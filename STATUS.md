@@ -1,13 +1,14 @@
-# WeighHere status — 27 Nov 2026
+# WeighHere status — 28 Nov 2026
 
-Compiled evening PT 27 Nov 2026 (nightly ship).
+Compiled evening PT 28 Nov 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **395** | +3 CAT (Love’s #388 Batesville; Pilot #261 Winona; Love’s #559 Indianola). 328 rows typed `cat`. |
-| **Batesville / Winona / Indianola / I-55 · US-82 (MS)** | **3** | **new 27 Nov — fifth Mississippi page** |
+| **Total rows in `data/stations.json`** | **403** | +8 CAT (Love’s #773 Eutaw; Pilot #76 Tuscaloosa; ONE9 #4555 Cottondale; TA #0016 Tuscaloosa; Petro #0319 Bucksville; Flying J #601 McCalla; TA Express #0947 Birmingham; Pilot #602 Birmingham). 336 rows typed `cat`. |
+| **Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL)** | **8** | **new 28 Nov — first Alabama page** |
+| Batesville / Winona / Indianola / I-55 · US-82 (MS) | 3 | 27 Nov — fifth Mississippi page |
 | Olive Branch / New Albany / Tupelo / Mooreville / US-78 · I-22 (MS) | 4 | 26 Nov — fourth Mississippi page |
 | Meridian / Toomsuba / Sandersville / I-20 · I-59 (MS) | 5 | 25 Nov — third Mississippi page |
 | Vicksburg / Jackson / Pearl / Flowood / Canton / I-20 · I-55 (MS) | 6 | 24 Nov — second Mississippi page |
@@ -98,10 +99,28 @@ Compiled evening PT 27 Nov 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 331 | display_group cat, recounted 27 Nov (+3 Batesville / Winona / Indianola) |
+| CAT / truck-stop cards | 339 | display_group cat, recounted 28 Nov (+8 Eutaw / Tuscaloosa / Birmingham) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Eutaw / Tuscaloosa / Birmingham** (`/eutaw-tuscaloosa-birmingham/`, title "CAT & Truck Scales near Eutaw, Tuscaloosa & Birmingham, AL" — H1 "Public scales near Tuscaloosa and Birmingham, Alabama"): first Alabama page — the shared I-20 / I-59 run from the Mississippi line (continuing east from the Meridian page) through Tuscaloosa to Birmingham, plus Pilot #602 on I-65 just north of the I-20/59 junction. All eight verified tonight (28 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary line of business, status Open, isDealer false; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates. Store lists: Pilot AL directory (`pilotcompany.com/locations/directory/us/al`, re-pulled tonight), Love’s AL store list from the 26 Nov all-locations pull (c1126/all.html), TA / Petro AL page (`ta-petro.com/location/al`, pulled tonight).
+
+- **Love’s #773 Eutaw** — 7561 Mesopotamia Street, Eutaw AL 35462, I-20/59 Exit 40 (AL-14) — CAT + Speedco + RV dump / RV hookup / RV oil change / RV mechanical / tires + propane + dog park, 4 back-in RV spaces, 96 truck spaces; Store Open 24-hours, Truck Care Open 24-hours; (205) 372-9244; geo 32.8667, -87.922208. County `greene`.
+- **Pilot Travel Center #76 Tuscaloosa** — 4416 Skyland Blvd E, Tuscaloosa AL 35405, I-20/59 Exit 76 — CAT; Open 24 Hours; RV-friendly flag; (205) 553-9710; geo 33.172903, -87.478517. County `tuscaloosa`.
+- **ONE9 Travel Center #4555 Cottondale** (Pilot Company, not a dealer) — 3201 Buttermilk Rd, Cottondale AL 35453, I-20 Exit 77 — CAT + Southern Tire Mart; Open 24 Hours; RV-friendly flag; (205) 633-2155; geo 33.178927, -87.446215. County `tuscaloosa`.
+- **TA Tuscaloosa #0016** — 3501 Buttermilk Road, Tuscaloosa AL 35453, I-20/59 Exit 77 (page says "I-20/159") — CAT Scale + RV Dump; fuel 24/7, no store-hours statement → `hours_24h` unknown; (205) 554-0215; geo 33.1759, -87.4462. County `tuscaloosa`.
+- **Petro Bucksville #0319** — 22526 Highway 216, McCalla AL 35111, I-20/59 Exit 100 — CAT Scale + RV Dump; fuel 24/7, no store-hours statement → unknown; (205) 477-9178; geo 33.2796, -87.0919. County `tuscaloosa`.
+- **Flying J Travel Center #601 McCalla** — 6098 McAshan Dr, McCalla AL 35111, I-20/59 Exit 104 — CAT + RV parking / RV fuel lanes / RV dump (Pilot data); Open 24 Hours; RV-friendly flag; (205) 477-9181; geo 33.321634, -87.046503. County `jefferson`.
+- **TA Express Birmingham #0947** — 901 Bankhead Hwy, Birmingham AL 35204, I-20 Exit 123 — CAT Scale; no store-hours statement → unknown; (205) 777-9910; geo 33.52936, -86.85116. County `jefferson`.
+- **Pilot Travel Center #602 Birmingham** — 224 Daniel Payne Dr, Birmingham AL 35207, I-65 Exit 264 — CAT + RV parking / RV fuel lanes / RV dump (Pilot data); Open 24 Hours; RV-friendly flag; (205) 323-2177; geo 33.562347, -86.83154. County `jefferson`.
+- Not listed: Pilot Dealer #1534 Livingston (651 AL-28, Exit 17 — dealer, no 318 CAT offering); Love’s #227 McCalla (CAT listed but "limited services" banner — held); Love’s Speedco #911 Cottondale (no CAT listed). No dedicated public scale house with an operator page found in Greene, Tuscaloosa or Jefferson County. CAT-staffing hours unpublished at all eight; livestock unknown.
+
+Wiring: new `eutaw_tuscaloosa_birmingham_body()` + `write()` in `build.py`, NAV (`etb`), footer list, new "Alabama:" hub lines on home/404 and PPM guide (after the Mississippi lines), Meridian page Related + east-into-Alabama cross-link, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 28 Nov 2026. Script: /workspace/wh-nightly/patch_1128.py; cache /workspace/wh-nightly/c1128.
+
+Alabama gaps / next (CAT checked on own pages tonight unless noted): **I-22 (Memphis–Birmingham)** — Pilot #1452 Winfield (159 Michael Spann Dr, I-22 Exit 30, CAT 318, 24h, not dealer — verified tonight), Love’s #814 Hamilton (CAT, full service), Love’s #466 Jasper (CAT, full), Love’s #1048 Quinton (CAT, full) → ready for a Hamilton / Winfield / Jasper / Quinton page. **I-20 east of Birmingham** — Love’s #530 Moody, TA Lincoln, Pilot Lincoln, Love’s #818 Heflin (all unchecked). **I-65** — Love’s #877 Cullman, Pilot Cullman, Love’s #381 Falkville, Pilot Decatur north; Love’s #368 Clanton, Love’s #718 / Pilot Hope Hull, TA Montgomery south (unchecked). Mississippi leftovers: Love’s #639 Lake (I-20 Exit 96, CAT, full) still on no page; Love’s #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (27 Nov)
 
 **Batesville / Winona / Indianola** (`/batesville-winona-indianola/`, title "CAT & Truck Scales near Batesville, Winona & Indianola, MS" — H1 "Public scales near Batesville, Winona and Indianola, Mississippi"): fifth Mississippi page — I-55 north between Canton and the Tennessee line, plus US-82 west from Winona into the Delta. All three re-verified tonight (27 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no limited-services banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open, not a dealer). Counties from the Census geocoder on operator coordinates. Pilot MS directory re-pulled tonight (cities unchanged: Gulfport, Jackson, Meridian, Moss Point, New Albany, Olive Branch, Pearl, Winona); Love’s MS store list from the 26 Nov pull (only Batesville and Canton on I-55 north of Jackson); TA/Petro MS pages have nothing on I-55 north.
 

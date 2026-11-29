@@ -112,6 +112,7 @@ PLACES = {
     "meridian-toomsuba-sandersville": ("Meridian, Toomsuba & Sandersville, MS", "Mississippi"),
     "olive-branch-new-albany-tupelo": ("Olive Branch, New Albany & Tupelo, MS", "Mississippi"),
     "batesville-winona-indianola": ("Batesville, Winona & Indianola, MS", "Mississippi"),
+    "eutaw-tuscaloosa-birmingham": ("Eutaw, Tuscaloosa & Birmingham, AL", "Alabama"),
 }
 STATE_NAMES = {"CA": "California", "AZ": "Arizona", "NV": "Nevada", "UT": "Utah", "ID": "Idaho", "WA": "Washington", "OR": "Oregon"}
 

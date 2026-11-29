@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = json.loads((ROOT / "data/stations.json").read_text())
 STATIONS = DATA["stations"]
 CHECKED = DATA["generated"]  # 2026-10-11
-CHECKED_HUMAN = "27 Nov 2026"
+CHECKED_HUMAN = "28 Nov 2026"
 
 NAV = [
     ("/los-angeles/", "LA County", "la"),
@@ -64,6 +64,7 @@ NAV = [
     ("/meridian-toomsuba-sandersville/", "Meridian / Toomsuba / Sandersville (MS)", "mts"),
     ("/olive-branch-new-albany-tupelo/", "Olive Branch / New Albany / Tupelo (MS)", "obt"),
     ("/batesville-winona-indianola/", "Batesville / Winona / Indianola (MS)", "bwi"),
+    ("/eutaw-tuscaloosa-birmingham/", "Eutaw / Tuscaloosa / Birmingham (AL)", "etb"),
     ("/mayer/", "Mayer / Cordes Lakes / I-17", "myr"),
     ("/white-hills/", "White Hills / Henderson / US-93", "wh"),
     ("/lake-havasu/", "Lake Havasu / I-40 Exit 9", "lh"),
@@ -238,6 +239,7 @@ def footer(rel="."):
     <li>Texas: <a href="/el-paso-santa-teresa/">El Paso / Anthony / Santa Teresa / I-10</a> · <a href="/amarillo/">Amarillo / I-40</a> · <a href="/van-horn-fort-stockton-pecos/">Van Horn / Fort Stockton / Pecos / I-10 · I-20</a> · <a href="/odessa-midland-big-spring/">Monahans / Odessa / Midland / Big Spring / I-20</a> · <a href="/sweetwater-abilene-cisco/">Sweetwater / Abilene / Cisco / I-20</a> · <a href="/weatherford-fort-worth/">Weatherford / Fort Worth west / I-20</a> · <a href="/vega-dumas-dalhart/">Vega / Dumas / Dalhart (Panhandle)</a> · <a href="/childress-wichita-falls/">Childress / Vernon / Wichita Falls / US-287</a> · <a href="/decatur-rhome-bridgeport/">Decatur / Rhome / Bridgeport / US-287</a> · <a href="/fort-worth-denton/">Fort Worth / Denton / I-35W</a> · <a href="/hillsboro-waco/">Hillsboro / Waco / Troy / I-35</a> · <a href="/south-dallas-ellis-county/">South Dallas / Red Oak / Italy / I-35E · I-45</a> · <a href="/rockwall-terrell-van/">Rockwall / Terrell / Canton / Van / I-30 · I-20</a> · <a href="/corsicana-buffalo-huntsville/">Corsicana / Fairfield / Buffalo / Huntsville / I-45</a> · <a href="/temple-belton-jarrell/">Temple / Belton / Jarrell / I-35</a> · <a href="/sulphur-springs-texarkana/">Caddo Mills / Sulphur Springs / Texarkana / I-30</a> · <a href="/tyler-winona/">Lindale / Tyler / Winona / I-20</a></li>
     <li>Louisiana: <a href="/shreveport-bossier-minden/">Greenwood / Shreveport / Haughton / Minden / I-20 · I-49</a> · <a href="/monroe-rayville-tallulah/">West Monroe / Monroe / Rayville / Tallulah / I-20</a> · <a href="/boyce-opelousas-lafayette/">Boyce / Bunkie / Opelousas / Lafayette / I-49 · I-10</a> · <a href="/lake-charles-vinton-egan/">Vinton / Lake Charles / Iowa / Egan / I-10</a> · <a href="/baton-rouge-hammond-slidell/">Port Allen / Baton Rouge / Hammond / Slidell / I-10 · I-12</a></li>
     <li>Mississippi: <a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point / I-59 · I-10</a> · <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Flowood / Canton / I-20 · I-55</a> · <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59</a> · <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22</a> · <a href="/batesville-winona-indianola/">Batesville / Winona / Indianola / I-55 · US-82</a></li>
+    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65</a></li>
         <li><a href="/las-cruces-deming-lordsburg/">Las Cruces / Deming / Lordsburg / I-10 (NM)</a></li>
         <li><a href="/el-paso-santa-teresa/">El Paso / Anthony / Santa Teresa / I-10 (TX · NM)</a></li>
         <li><a href="/amarillo/">Amarillo / I-40 (TX)</a></li>
@@ -266,6 +268,7 @@ def footer(rel="."):
         <li><a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville (MS)</a></li>
         <li><a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo (MS)</a></li>
         <li><a href="/batesville-winona-indianola/">Batesville / Winona / Indianola (MS)</a></li>
+        <li><a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham (AL)</a></li>
         <li><a href="/mayer/">Mayer / Cordes Lakes / I-17</a></li>
         <li><a href="/white-hills/">White Hills / Henderson / US-93</a></li>
         <li><a href="/lake-havasu/">Lake Havasu / I-40 Exit 9</a></li>
@@ -5091,6 +5094,81 @@ def sulphur_springs_texarkana_body():
 </main>
 """ + map_script(cat)
 
+def eutaw_tuscaloosa_birmingham_body():
+    order_cat = [
+        "loves-773-eutaw-al",
+        "pilot-76-tuscaloosa-al",
+        "one9-4555-cottondale-al",
+        "ta-0016-tuscaloosa-al",
+        "petro-0319-bucksville-al",
+        "flying-j-601-mccalla-al",
+        "ta-express-0947-birmingham-al",
+        "pilot-602-birmingham-al",
+    ]
+    by_id = {s["id"]: s for s in STATIONS}
+    cat = [by_id[i] for i in order_cat if i in by_id]
+    cards_c = "\n".join(card(s) for s in cat)
+    n = len(cat)
+    dedicated_block = """
+  <div class="box box-call" id="dedicated">
+    <h2>No verified dedicated public scale house here yet</h2>
+    <p>We have not found a walk-up public scale house in Greene, Tuscaloosa or Jefferson County with an operator page we can cite. We are not inventing one from steel mills, coal yards, quarries, timber and paper mills, scrap yards, or third-party trucker directories. All eight stops below are CAT Scales at truck stops, verified on Love’s, Pilot Company and TA / Petro’s own location pages.</p>
+  </div>
+"""
+    return f"""
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Eutaw · Tuscaloosa · Cottondale · McCalla · Birmingham · I-20 · I-59 · I-65 · Alabama · listings checked {CHECKED_HUMAN}</p>
+    <h1>Public scales near Tuscaloosa and Birmingham, Alabama</h1>
+    <p class="lede">Eight CAT Scales verified on the operators’ <em>own</em> location pages along the shared I-20 / I-59 run across west Alabama, from the Mississippi line to Birmingham: Love’s #773 at Exit 40 in Eutaw; Pilot #76 at Exit 76 and ONE9 #4555 and TA #0016 at Exit 77 on the east side of Tuscaloosa; Petro #0319 at Exit 100 (Bucksville) and Flying J #601 at Exit 104 in McCalla; TA Express #0947 at Exit 123 in west Birmingham; and Pilot #602 just north of downtown on I-65 at Exit 264. Useful for U-Haul and PPM moves around the University of Alabama and the Birmingham metro, RVs and boat trailers headed for Lake Tuscaloosa, Tannehill and the Black Warrior, and horse trailers between Meridian and Atlanta.</p>
+    <p class="meta-line">{n} verified listings · 0 dedicated houses · {len(cat)} CAT stops · Greene, Tuscaloosa and Jefferson Counties AL</p>
+  </div>
+</section>
+<div class="wrap prose">
+  {filters()}
+  {dedicated_block}
+
+  <div data-filter-section>
+  <h2 class="section-h" id="cat">CAT Scales from Eutaw to Birmingham</h2>
+  <p class="section-note">We list only stops verified on the operator’s own location page, west to east by I-20 / I-59 exit, with Pilot #602 on I-65 last. Love’s #773 says Store Open 24-hours (Truck Care too), and the four Pilot Company pages (Pilot #76, ONE9 #4555, Flying J #601, Pilot #602) say Open 24 Hours. The three TA / Petro pages sell fuel 24/7 but publish no store-hours statement, so we leave their hours unknown. None publishes a CAT-staffing schedule. Love’s #773 lists an RV dump, RV hookup and RV motorhome mechanical and tire services; TA #0016 and Petro #0319 list an RV dump; Pilot’s data for Flying J #601 and Pilot #602 lists RV parking, RV fuel lanes and an RV dump station. 2,000 lb floor. No corner weights. Weigh the whole rig, then drop the trailer and weigh again if you need a trailer-only number.</p>
+  <div class="cards">{cards_c}</div>
+  </div>
+  <hr class="hazard">
+  <div class="box box-warn" id="do-not-go">
+    <h2>Do not go here for a ticket</h2>
+    <p>Alabama commercial vehicle enforcement weigh stations and inspection pull-offs on I-20 / I-59 and I-65 are for commercial vehicles — not a place to buy a civilian weight ticket for a U-Haul, RV, boat, horse trailer, or PPM load. Follow posted signs; do not treat this directory as a bypass guide.</p>
+  </div>
+
+  <div class="box box-call">
+    <h3>What we still need to verify</h3>
+    <p>Any dedicated public scale house in Greene, Tuscaloosa or Jefferson County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all eight stops, and store hours at the three TA / Petro stops. Not listed: the Pilot Dealer store #1534 at Exit 17 in Livingston (its own page lists no CAT Scale); Love’s #227 McCalla, whose own page marks it as limited services (held, same rule as other limited-services Love’s); and the Love’s Speedco in Cottondale (truck service only, no CAT Scale listed). Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. I-22 toward Memphis (Pilot #1452 Winfield, Love’s #814 Hamilton, Love’s #466 Jasper, Love’s #1048 Quinton) and I-20 east of Birmingham (Love’s #530 Moody, TA Lincoln, Love’s #818 Heflin) are not on a page yet. West on I-20 / I-59 into Mississippi, see <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville</a>; north Mississippi on US-78 / I-22, see <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a>. Livestock policy everywhere.</p>
+  </div>
+  <p class="cite">Sources: <a href="https://www.loves.com/locations/al/eutaw/loves-travel-stop-eutaw-773">Love’s #773 Eutaw</a> · <a href="https://pilotcompany.com/locations/us/al/tuscaloosa/4416-skyland-blvd-e">Pilot #76 Tuscaloosa</a> · <a href="https://pilotcompany.com/locations/us/al/cottondale/3201-buttermilk-rd">ONE9 #4555 Cottondale</a> · <a href="https://www.ta-petro.com/location/al/ta-tuscaloosa/">TA Tuscaloosa #0016</a> · <a href="https://www.ta-petro.com/location/al/petro-bucksville/">Petro Bucksville #0319</a> · <a href="https://pilotcompany.com/locations/us/al/mccalla/6098-mcashan-dr">Flying J #601 McCalla</a> · <a href="https://www.ta-petro.com/location/al/ta-express-birmingham/">TA Express Birmingham #0947</a> · <a href="https://pilotcompany.com/locations/us/al/birmingham/224-daniel-payne-dr">Pilot #602 Birmingham</a> · <a href="https://catscale.com/cat-scale-locator/">CAT Scale locator</a>. Checked {CHECKED_HUMAN}.</p>
+  <div class="related">
+    <h2>Related</h2>
+    <ul>
+      <li><a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59 public scales (MS)</a></li>
+      <li><a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22 public scales (MS)</a></li>
+      <li><a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Flowood / Canton / I-20 · I-55 public scales (MS)</a></li>
+      <li><a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point / I-59 · I-10 public scales (MS)</a></li>
+      <li><a href="/guides/ppm-weight-tickets/">How to get PPM weight tickets for a U-Haul move</a></li>
+      <li><a href="/guides/cat-scale-cost/">How much does a CAT Scale cost?</a></li>
+      <li><a href="/guides/tongue-weight/">How to weigh a travel trailer and check tongue weight</a></li>
+      <li><a href="/guides/uhaul-truck-weight/">How much does a U-Haul truck weigh?</a></li>
+      <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
+      <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
+      <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
+      <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
+      <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
+      <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
+    </ul>
+  </div>
+</div>
+</main>
+""" + map_script(cat)
+
 def batesville_winona_indianola_body():
     order_cat = [
         "loves-388-batesville-ms",
@@ -5277,12 +5355,13 @@ def meridian_toomsuba_sandersville_body():
 
   <div class="box box-call">
     <h3>What we still need to verify</h3>
-    <p>Any dedicated public scale house in Lauderdale or Jones County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all five stops. Pilot’s Mississippi directory lists two stores in Meridian (Mr. Fuel #1203 and Pilot #388), and TA / Petro’s only east-Mississippi page is TA Meridian. Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. Hattiesburg (Love’s #565, which its own page marks as limited services), Magee on US-49 (Love’s #699), Lucedale on US-98 (Love’s #864) and McComb on I-55 (Love’s #393; TA McComb lists no CAT Scale) are not on a page yet. North Mississippi on US-78 / I-22, see <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a>. West on I-20, see <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Canton</a>; south on I-59 to the coast, see <a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point</a>. Livestock policy everywhere.</p>
+    <p>Any dedicated public scale house in Lauderdale or Jones County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all five stops. Pilot’s Mississippi directory lists two stores in Meridian (Mr. Fuel #1203 and Pilot #388), and TA / Petro’s only east-Mississippi page is TA Meridian. Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. Hattiesburg (Love’s #565, which its own page marks as limited services), Magee on US-49 (Love’s #699), Lucedale on US-98 (Love’s #864) and McComb on I-55 (Love’s #393; TA McComb lists no CAT Scale) are not on a page yet. North Mississippi on US-78 / I-22, see <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a>. West on I-20, see <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Canton</a>; south on I-59 to the coast, see <a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point</a>. East on I-20 / I-59 into Alabama, see <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham</a>. Livestock policy everywhere.</p>
   </div>
   <p class="cite">Sources: <a href="https://www.loves.com/locations/ms/sandersville/loves-travel-stop-sandersville-848">Love’s #848 Sandersville</a> · <a href="https://pilotcompany.com/locations/us/ms/meridian/10580-old-hwy-80-w">Mr. Fuel #1203 Meridian</a> · <a href="https://pilotcompany.com/locations/us/ms/meridian/1555-tommy-webb-dr">Pilot #388 Meridian</a> · <a href="https://www.ta-petro.com/location/ms/ta-meridian/">TA Meridian #0047</a> · <a href="https://www.loves.com/locations/ms/toomsuba/loves-travel-stop-toomsuba-343">Love’s #343 Toomsuba</a> · <a href="https://catscale.com/cat-scale-locator/">CAT Scale locator</a>. Checked {CHECKED_HUMAN}.</p>
   <div class="related">
     <h2>Related</h2>
     <ul>
+      <li><a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 public scales (AL)</a></li>
       <li><a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22 public scales (MS)</a></li>
       <li><a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Flowood / Canton / I-20 · I-55 public scales (MS)</a></li>
       <li><a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point / I-59 · I-10 public scales (MS)</a></li>
@@ -7469,6 +7548,7 @@ def page_guide_uhaul_weigh_stations():
     <li>Texas: <a href="/el-paso-santa-teresa/">El Paso</a>, <a href="/amarillo/">Amarillo</a>, <a href="/fort-worth-denton/">Fort Worth / Denton</a>, <a href="/south-dallas-ellis-county/">South Dallas</a>, <a href="/rockwall-terrell-van/">Rockwall / Terrell</a>, <a href="/hillsboro-waco/">Waco</a>, <a href="/corsicana-buffalo-huntsville/">Corsicana / Huntsville</a>, <a href="/temple-belton-jarrell/">Temple / Belton</a>, <a href="/sulphur-springs-texarkana/">Sulphur Springs / Texarkana</a>, <a href="/tyler-winona/">Tyler</a></li>
     <li>Louisiana: <a href="/shreveport-bossier-minden/">Shreveport / Bossier / Minden</a> · <a href="/monroe-rayville-tallulah/">Monroe / Tallulah</a> · <a href="/boyce-opelousas-lafayette/">Boyce / Opelousas / Lafayette</a> · <a href="/lake-charles-vinton-egan/">Lake Charles / Vinton</a> · <a href="/baton-rouge-hammond-slidell/">Baton Rouge / Hammond / Slidell</a></li>
     <li>Mississippi: <a href="/gulfport-biloxi-moss-point/">Gulfport / Biloxi / Moss Point</a> · <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Canton</a> · <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville</a> · <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a> · <a href="/batesville-winona-indianola/">Batesville / Winona / Indianola</a></li>
+    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham</a></li>
     <li>Utah, Idaho and the Northwest: <a href="/springville-salt-lake/">Salt Lake City</a>, <a href="/boise-treasure-valley/">Boise</a>, <a href="/portland-troutdale/">Portland</a>, <a href="/spokane-post-falls/">Spokane</a></li>
   </ul>
   <p>See <a href="/">all WeighHere areas</a>.</p>
@@ -8951,6 +9031,15 @@ def main():
         "fwd",
         "../",
         fort_worth_denton_body(),
+        leaflet,
+    )
+    write(
+        ROOT / "eutaw-tuscaloosa-birmingham" / "index.html",
+        "Eutaw / Tuscaloosa / Birmingham public scales — CAT on I-20 / I-59 | WeighHere",
+        "Eight CAT Scales verified on operators’ own pages in west Alabama: Love’s #773 Eutaw, Pilot #76, ONE9 #4555 and TA #0016 Tuscaloosa, Petro #0319 and Flying J #601 McCalla, TA Express #0947 and Pilot #602 Birmingham.",
+        "etb",
+        "../",
+        eutaw_tuscaloosa_birmingham_body(),
         leaflet,
     )
     write(
