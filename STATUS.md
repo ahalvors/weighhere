@@ -1,13 +1,14 @@
-# WeighHere status — 28 Nov 2026
+# WeighHere status — 29 Nov 2026
 
-Compiled evening PT 28 Nov 2026 (nightly ship).
+Compiled evening PT 29 Nov 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **403** | +8 CAT (Love’s #773 Eutaw; Pilot #76 Tuscaloosa; ONE9 #4555 Cottondale; TA #0016 Tuscaloosa; Petro #0319 Bucksville; Flying J #601 McCalla; TA Express #0947 Birmingham; Pilot #602 Birmingham). 336 rows typed `cat`. |
-| **Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL)** | **8** | **new 28 Nov — first Alabama page** |
+| **Total rows in `data/stations.json`** | **407** | +4 CAT (Love’s #814 Hamilton; Pilot #1452 Winfield; Love’s #466 Jasper; Love’s #1048 Quinton). 340 rows typed `cat`. |
+| **Hamilton / Winfield / Jasper / Quinton / I-22 (AL)** | **4** | **new 29 Nov — second Alabama page** |
+| Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL) | 8 | 28 Nov — first Alabama page |
 | Batesville / Winona / Indianola / I-55 · US-82 (MS) | 3 | 27 Nov — fifth Mississippi page |
 | Olive Branch / New Albany / Tupelo / Mooreville / US-78 · I-22 (MS) | 4 | 26 Nov — fourth Mississippi page |
 | Meridian / Toomsuba / Sandersville / I-20 · I-59 (MS) | 5 | 25 Nov — third Mississippi page |
@@ -99,10 +100,24 @@ Compiled evening PT 28 Nov 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 339 | display_group cat, recounted 28 Nov (+8 Eutaw / Tuscaloosa / Birmingham) |
+| CAT / truck-stop cards | 343 | display_group cat, recounted 29 Nov (+4 Hamilton / Winfield / Jasper / Quinton) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Hamilton / Winfield / Jasper / Quinton** (`/hamilton-winfield-jasper/`, title "Truck Scales near Hamilton, Winfield & Jasper, AL" — H1 "Public scales near Hamilton, Winfield and Jasper, Alabama"): second Alabama page — I-22 across northwest Alabama from the Mississippi line (continuing east from the Olive Branch / New Albany / Tupelo page) to the edge of the Birmingham metro. All four re-verified tonight (29 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open / Regular Business Operation, isDealer false). Counties from the Census geocoder on operator coordinates (all four returned Marion or Walker). Pilot AL directory (c1128/p_al.html) has only Winfield on I-22 in Alabama (the other I-22 hit is New Albany MS); TA / Petro AL page (c1128/ta_al.html) lists no I-22 store.
+
+- **Love’s #814 Hamilton** — 1126 County Hwy 35, Hamilton AL 35570, I-22 Exit 14 (CR Hwy-35) — CAT + Speedco on site + RV dump / RV friendly parking / RV oil change / RV mechanical / tires + propane + dog park + laundry, 81 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (205) 754-3100; geo 34.092609, -88.004672. County `marion`.
+- **Pilot Travel Center #1452 Winfield** — 159 Michael Spann Dr, Winfield AL 35594, I-22 Exit 30 — CAT (318) + Southern Tire Mart service center; Open 24 Hours (is24Hours true); not flagged RV-friendly; (659) 265-0547 (travel-center line in page data; 659 is the 205 overlay); geo 33.9928, -87.77867. County `marion`.
+- **Love’s #466 Jasper** — 83 Carl Cannon Blvd, Jasper AL 35501, I-22 Exit 65 — CAT + RV dump / RV oil change / RV mechanical / tires + propane + dog park, 68 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (205) 295-1706; geo 33.790777, -87.241662. County `walker`.
+- **Love’s #1048 Quinton** — 220 Elza's Way, Quinton AL 35130, I-22 Exit 78 (NEC) — CAT + RV dump / RV friendly parking / RV hookup, 5 back-in RV spaces, dog park, laundry, 123 truck spaces; Store Open 24-hours (no Truck Care listed); (205) 649-9087; geo 33.68023, -87.08175. County `walker`.
+- Not listed: nothing else from Love’s / Pilot / Flying J / TA / Petro on I-22 in Alabama. No dedicated public scale house with an operator page found in Marion or Walker County. CAT-staffing hours unpublished at all four; livestock unknown.
+
+Wiring: new `hamilton_winfield_jasper_body()` + `write()` in `build.py`, NAV (`hwj`), footer list, "Alabama:" hub lines on home/404 and guides extended, Olive Branch page Related + east-on-I-22-into-Alabama cross-link, Eutaw page Related + gap text (I-22 now linked), `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 29 Nov 2026. Script: /workspace/wh-nightly/patch_1129.py (+ status_1129.py); cache /workspace/wh-nightly/c1129.
+
+Alabama gaps / next: **I-20 east of Birmingham** — Love’s #530 Moody, TA Lincoln, Pilot Lincoln, Love’s #818 Heflin (all unchecked; TA Lincoln is on ta-petro.com/location/al/ta-lincoln) → candidate for a Moody / Lincoln / Heflin page. **I-59 northeast** — Petro Gadsden (ta-petro.com/location/al/petro-gadsden, unchecked). **I-65** — Love’s #877 Cullman, Pilot Cullman, Love’s #381 Falkville, Pilot Decatur north; Love’s #368 Clanton, Love’s #718 / Pilot Hope Hull, TA Montgomery, Petro Shorter (I-85) south (unchecked). **Gulf** — TA Mobile, TA Robertsdale, Petro Dodge City (unchecked). Mississippi leftovers: Love’s #639 Lake (I-20 Exit 96, CAT, full) still on no page; Love’s #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (28 Nov)
 
 **Eutaw / Tuscaloosa / Birmingham** (`/eutaw-tuscaloosa-birmingham/`, title "CAT & Truck Scales near Eutaw, Tuscaloosa & Birmingham, AL" — H1 "Public scales near Tuscaloosa and Birmingham, Alabama"): first Alabama page — the shared I-20 / I-59 run from the Mississippi line (continuing east from the Meridian page) through Tuscaloosa to Birmingham, plus Pilot #602 on I-65 just north of the I-20/59 junction. All eight verified tonight (28 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary line of business, status Open, isDealer false; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates. Store lists: Pilot AL directory (`pilotcompany.com/locations/directory/us/al`, re-pulled tonight), Love’s AL store list from the 26 Nov all-locations pull (c1126/all.html), TA / Petro AL page (`ta-petro.com/location/al`, pulled tonight).
 
