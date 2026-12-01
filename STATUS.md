@@ -1,13 +1,14 @@
-# WeighHere status — 29 Nov 2026
+# WeighHere status — 30 Nov 2026
 
-Compiled evening PT 29 Nov 2026 (nightly ship).
+Compiled evening PT 30 Nov 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **407** | +4 CAT (Love’s #814 Hamilton; Pilot #1452 Winfield; Love’s #466 Jasper; Love’s #1048 Quinton). 340 rows typed `cat`. |
-| **Hamilton / Winfield / Jasper / Quinton / I-22 (AL)** | **4** | **new 29 Nov — second Alabama page** |
+| **Total rows in `data/stations.json`** | **412** | +5 CAT (Love’s #530 Moody; Pilot #497 Lincoln; TA #0532 Lincoln; Love’s #818 Heflin; Petro #0352 Gadsden). 345 rows typed `cat`. |
+| **Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL)** | **5** | **new 30 Nov — third Alabama page** |
+| Hamilton / Winfield / Jasper / Quinton / I-22 (AL) | 4 | 29 Nov — second Alabama page |
 | Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL) | 8 | 28 Nov — first Alabama page |
 | Batesville / Winona / Indianola / I-55 · US-82 (MS) | 3 | 27 Nov — fifth Mississippi page |
 | Olive Branch / New Albany / Tupelo / Mooreville / US-78 · I-22 (MS) | 4 | 26 Nov — fourth Mississippi page |
@@ -100,10 +101,25 @@ Compiled evening PT 29 Nov 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 343 | display_group cat, recounted 29 Nov (+4 Hamilton / Winfield / Jasper / Quinton) |
+| CAT / truck-stop cards | 348 | display_group cat, recounted 30 Nov (+5 Moody / Lincoln / Heflin / Gadsden) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Moody / Lincoln / Heflin / Gadsden** (`/moody-lincoln-heflin/`, title "CAT & Truck Scales near Moody, Lincoln, Heflin & Gadsden, AL" — H1 "Public scales near Moody, Lincoln, Heflin and Gadsden, Alabama"): third Alabama page — I-20 east of Birmingham to the Georgia line, plus Petro Gadsden on I-59 northeast. All five verified tonight (30 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open / Regular Business Operation, isDealer false; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (St. Clair, Talladega, Cleburne, Etowah). Store lists: Pilot AL directory (c1128/p_al.html — Lincoln has two stores, #497 and #1549; nothing in Oxford / Anniston), Love’s AL list from c1126/all.html (Moody, Heflin only on this stretch), TA / Petro AL page (c1128/ta_al.html — TA Lincoln, Petro Gadsden).
+
+- **Love’s #530 Moody** — 2625 Kelly Creek Rd S, Moody AL 35004, I-20 Exit 147 — CAT + RV dump / RV friendly parking / RV mechanical / RV tires + propane + dog park + laundry, 95 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (205) 699-2977; geo 33.577002, -86.477205. County `st-clair`.
+- **Pilot Travel Center #497 Lincoln** — 130 Honda Dr, Lincoln AL 35096, I-20 Exit 165 — CAT (318); Open 24 Hours (is24Hours true); RV-friendly flag; (205) 763-2225; geo 33.593045, -86.159239. County `talladega`.
+- **TA Lincoln #0532** — 75246 Alabama 77, Lincoln AL 35096, I-20 Exit 168 — CAT Scale + laundry + pet area, 4-bay truck service (6 a.m.–11 p.m.); page says Open 24 Hours → `hours_24h` yes; no RV dump listed; (205) 763-2771; geo 33.5865, -86.1248. County `talladega`.
+- **Love’s #818 Heflin** — 6647 Hwy 46, Heflin AL 36264, I-20 Exit 205 (AL-46) — CAT + Speedco + RV dump / RV friendly parking / RV hookup / RV trailer tires & batteries / RV oil change / RV mechanical / tires, 7 back-in RV spaces, propane, dog park, laundry, 72 truck spaces; Store Open 24-hours, Truck Care Open 24-hours; (256) 807-6001; geo 33.647017, -85.506004. County `cleburne`.
+- **Petro Gadsden #0352** — 1724 West Grand Avenue, Gadsden AL 35904, I-59 Exit 181 — CAT Scale + RV Dump + laundry + pet area + ministry services, 6-bay truck service (24h); fuel 24/7 but no store-hours statement → `hours_24h` unknown; (256) 413-7135; geo 33.9956, -86.0827. County `etowah`.
+- Not listed: **Pilot #1549 Lincoln** (75750 AL-77, I-20 Exit 168, company store, Open) — no 318 CAT offering in its primary line of business on its own page → held/excluded. No Love’s / Pilot / TA / Petro store between Lincoln and Heflin (Oxford / Anniston). No dedicated public scale house with an operator page found in St. Clair, Talladega, Cleburne or Etowah County. CAT-staffing hours unpublished at all five; livestock unknown.
+
+Wiring: new `moody_lincoln_heflin_body()` + `write()` in `build.py`, NAV (`mlh`), footer list, "Alabama:" hub lines on home/404 and guides extended, Eutaw page Related + gap text (I-20 east now linked), Hamilton page Related, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 30 Nov 2026. Script: /workspace/wh-nightly/patch_1130.py (+ status_1130.py); cache /workspace/wh-nightly/c1130.
+
+Alabama gaps / next: **I-65 north** — Love’s #877 Cullman, Pilot Cullman, Love’s #381 Falkville, Love’s #746 Decatur, Pilot #441 Decatur, Love’s #266 Ardmore (unchecked) → candidate for a Cullman / Falkville / Decatur / Ardmore page. **I-65 south / I-85** — Love’s #368 Clanton, Love’s #718 / Pilot #604 Hope Hull, TA Montgomery, Petro Shorter, Pilot Tuskegee / Cusseta (unchecked). **Gulf** — TA Mobile, TA Robertsdale, Petro Dodge City, Pilot #75 Satsuma, Pilot #302 Theodore (unchecked). **Georgia line** — Pilot #312 Tallapoosa GA (I-20, CAT shown on the Lincoln page data; not checked on its own page; no Georgia pages yet). Mississippi leftovers: Love’s #639 Lake (I-20 Exit 96, CAT, full) still on no page; Love’s #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (29 Nov)
 
 **Hamilton / Winfield / Jasper / Quinton** (`/hamilton-winfield-jasper/`, title "Truck Scales near Hamilton, Winfield & Jasper, AL" — H1 "Public scales near Hamilton, Winfield and Jasper, Alabama"): second Alabama page — I-22 across northwest Alabama from the Mississippi line (continuing east from the Olive Branch / New Albany / Tupelo page) to the edge of the Birmingham metro. All four re-verified tonight (29 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open / Regular Business Operation, isDealer false). Counties from the Census geocoder on operator coordinates (all four returned Marion or Walker). Pilot AL directory (c1128/p_al.html) has only Winfield on I-22 in Alabama (the other I-22 hit is New Albany MS); TA / Petro AL page (c1128/ta_al.html) lists no I-22 store.
 

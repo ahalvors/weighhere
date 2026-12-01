@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = json.loads((ROOT / "data/stations.json").read_text())
 STATIONS = DATA["stations"]
 CHECKED = DATA["generated"]  # 2026-10-11
-CHECKED_HUMAN = "29 Nov 2026"
+CHECKED_HUMAN = "30 Nov 2026"
 
 NAV = [
     ("/los-angeles/", "LA County", "la"),
@@ -66,6 +66,7 @@ NAV = [
     ("/batesville-winona-indianola/", "Batesville / Winona / Indianola (MS)", "bwi"),
     ("/eutaw-tuscaloosa-birmingham/", "Eutaw / Tuscaloosa / Birmingham (AL)", "etb"),
     ("/hamilton-winfield-jasper/", "Hamilton / Winfield / Jasper (AL)", "hwj"),
+    ("/moody-lincoln-heflin/", "Moody / Lincoln / Heflin / Gadsden (AL)", "mlh"),
     ("/mayer/", "Mayer / Cordes Lakes / I-17", "myr"),
     ("/white-hills/", "White Hills / Henderson / US-93", "wh"),
     ("/lake-havasu/", "Lake Havasu / I-40 Exit 9", "lh"),
@@ -240,7 +241,7 @@ def footer(rel="."):
     <li>Texas: <a href="/el-paso-santa-teresa/">El Paso / Anthony / Santa Teresa / I-10</a> · <a href="/amarillo/">Amarillo / I-40</a> · <a href="/van-horn-fort-stockton-pecos/">Van Horn / Fort Stockton / Pecos / I-10 · I-20</a> · <a href="/odessa-midland-big-spring/">Monahans / Odessa / Midland / Big Spring / I-20</a> · <a href="/sweetwater-abilene-cisco/">Sweetwater / Abilene / Cisco / I-20</a> · <a href="/weatherford-fort-worth/">Weatherford / Fort Worth west / I-20</a> · <a href="/vega-dumas-dalhart/">Vega / Dumas / Dalhart (Panhandle)</a> · <a href="/childress-wichita-falls/">Childress / Vernon / Wichita Falls / US-287</a> · <a href="/decatur-rhome-bridgeport/">Decatur / Rhome / Bridgeport / US-287</a> · <a href="/fort-worth-denton/">Fort Worth / Denton / I-35W</a> · <a href="/hillsboro-waco/">Hillsboro / Waco / Troy / I-35</a> · <a href="/south-dallas-ellis-county/">South Dallas / Red Oak / Italy / I-35E · I-45</a> · <a href="/rockwall-terrell-van/">Rockwall / Terrell / Canton / Van / I-30 · I-20</a> · <a href="/corsicana-buffalo-huntsville/">Corsicana / Fairfield / Buffalo / Huntsville / I-45</a> · <a href="/temple-belton-jarrell/">Temple / Belton / Jarrell / I-35</a> · <a href="/sulphur-springs-texarkana/">Caddo Mills / Sulphur Springs / Texarkana / I-30</a> · <a href="/tyler-winona/">Lindale / Tyler / Winona / I-20</a></li>
     <li>Louisiana: <a href="/shreveport-bossier-minden/">Greenwood / Shreveport / Haughton / Minden / I-20 · I-49</a> · <a href="/monroe-rayville-tallulah/">West Monroe / Monroe / Rayville / Tallulah / I-20</a> · <a href="/boyce-opelousas-lafayette/">Boyce / Bunkie / Opelousas / Lafayette / I-49 · I-10</a> · <a href="/lake-charles-vinton-egan/">Vinton / Lake Charles / Iowa / Egan / I-10</a> · <a href="/baton-rouge-hammond-slidell/">Port Allen / Baton Rouge / Hammond / Slidell / I-10 · I-12</a></li>
     <li>Mississippi: <a href="/gulfport-biloxi-moss-point/">Poplarville / Picayune / Gulfport / Biloxi / Moss Point / I-59 · I-10</a> · <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Pearl / Flowood / Canton / I-20 · I-55</a> · <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59</a> · <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22</a> · <a href="/batesville-winona-indianola/">Batesville / Winona / Indianola / I-55 · US-82</a></li>
-    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65</a> · <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton / I-22</a></li>
+    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65</a> · <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton / I-22</a> · <a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin / Gadsden / I-20 · I-59</a></li>
         <li><a href="/las-cruces-deming-lordsburg/">Las Cruces / Deming / Lordsburg / I-10 (NM)</a></li>
         <li><a href="/el-paso-santa-teresa/">El Paso / Anthony / Santa Teresa / I-10 (TX · NM)</a></li>
         <li><a href="/amarillo/">Amarillo / I-40 (TX)</a></li>
@@ -271,6 +272,7 @@ def footer(rel="."):
         <li><a href="/batesville-winona-indianola/">Batesville / Winona / Indianola (MS)</a></li>
         <li><a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham (AL)</a></li>
         <li><a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper (AL)</a></li>
+        <li><a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin / Gadsden (AL)</a></li>
         <li><a href="/mayer/">Mayer / Cordes Lakes / I-17</a></li>
         <li><a href="/white-hills/">White Hills / Henderson / US-93</a></li>
         <li><a href="/lake-havasu/">Lake Havasu / I-40 Exit 9</a></li>
@@ -5096,6 +5098,77 @@ def sulphur_springs_texarkana_body():
 </main>
 """ + map_script(cat)
 
+def moody_lincoln_heflin_body():
+    order_cat = [
+        "loves-530-moody-al",
+        "pilot-497-lincoln-al",
+        "ta-0532-lincoln-al",
+        "loves-818-heflin-al",
+        "petro-0352-gadsden-al",
+    ]
+    by_id = {s["id"]: s for s in STATIONS}
+    cat = [by_id[i] for i in order_cat if i in by_id]
+    cards_c = "\n".join(card(s) for s in cat)
+    n = len(cat)
+    dedicated_block = """
+  <div class="box box-call" id="dedicated">
+    <h2>No verified dedicated public scale house here yet</h2>
+    <p>We have not found a walk-up public scale house in St. Clair, Talladega, Cleburne or Etowah County with an operator page we can cite. We are not inventing one from quarries, steel and pipe plants, scrap yards, or third-party trucker directories. All five stops below are CAT Scales at truck stops, verified on Love’s, Pilot Company’s and TA / Petro’s own location pages.</p>
+  </div>
+"""
+    return f"""
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Moody · Lincoln · Heflin · Gadsden · I-20 · I-59 · Alabama · listings checked {CHECKED_HUMAN}</p>
+    <h1>Public scales near Moody, Lincoln, Heflin and Gadsden, Alabama</h1>
+    <p class="lede">Five CAT Scales verified on the operators’ <em>own</em> location pages east and northeast of Birmingham: on I-20 toward Atlanta, Love’s #530 at Exit 147 in Moody, Pilot #497 at Exit 165 and TA #0532 at Exit 168 in Lincoln, and Love’s #818 at Exit 205 in Heflin, the last big stop before the Georgia line; plus Petro #0352 at I-59 Exit 181 in Gadsden. Useful for U-Haul and PPM moves on the Birmingham–Atlanta corridor, boat trailers on Logan Martin Lake, RVs headed to Talladega, and horse trailers between Birmingham and north Georgia.</p>
+    <p class="meta-line">{n} verified listings · 0 dedicated houses · {len(cat)} CAT stops · St. Clair, Talladega, Cleburne and Etowah Counties AL</p>
+  </div>
+</section>
+<div class="wrap prose">
+  {filters()}
+  {dedicated_block}
+
+  <div data-filter-section>
+  <h2 class="section-h" id="cat">CAT Scales on I-20 from Moody to Heflin, and I-59 at Gadsden</h2>
+  <p class="section-note">We list only stops verified on the operator’s own location page, west to east by I-20 exit, then Gadsden on I-59. Both Love’s pages say Store Open 24-hours (Truck Care at Moody is listed 6 a.m. – 11 p.m.; at Heflin it is listed 24 hours), Pilot #497’s page says Open 24 Hours, and TA Lincoln’s page says Open 24 Hours. Petro Gadsden’s page sells fuel 24/7 but gives no store-hours statement. None publishes a CAT-staffing schedule. Love’s #530 and #818 list an RV dump and RV friendly parking (Heflin also lists RV hookup and 7 back-in RV spaces); Petro Gadsden lists an RV dump; Pilot flags #497 RV-friendly. 2,000 lb floor. No corner weights. Weigh the whole rig, then drop the trailer and weigh again if you need a trailer-only number.</p>
+  <div class="cards">{cards_c}</div>
+  </div>
+  <hr class="hazard">
+  <div class="box box-warn" id="do-not-go">
+    <h2>Do not go here for a ticket</h2>
+    <p>Alabama commercial vehicle enforcement weigh stations and inspection pull-offs on I-20 and I-59 are for commercial vehicles — not a place to buy a civilian weight ticket for a U-Haul, RV, boat, horse trailer, or PPM load. Follow posted signs; do not treat this directory as a bypass guide.</p>
+  </div>
+
+  <div class="box box-call">
+    <h3>What we still need to verify</h3>
+    <p>Any dedicated public scale house in St. Clair, Talladega, Cleburne or Etowah County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all five stops, and Petro Gadsden’s store hours. Not listed: Pilot #1549 at I-20 Exit 168 in Lincoln (75750 AL-77) — its own page lists no CAT Scale, so use TA #0532 across the exit or Pilot #497 at Exit 165. Love’s, Pilot and TA / Petro publish no store between Lincoln and Heflin (Oxford / Anniston). Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. West into Birmingham, Tuscaloosa and I-65, see <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham</a>; northwest on I-22, see <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton</a>. Livestock policy everywhere.</p>
+  </div>
+  <p class="cite">Sources: <a href="https://www.loves.com/locations/al/moody/loves-travel-stop-moody-530">Love’s #530 Moody</a> · <a href="https://pilotcompany.com/locations/us/al/lincoln/130-honda-dr">Pilot #497 Lincoln</a> · <a href="https://www.ta-petro.com/location/al/ta-lincoln/">TA Lincoln #0532</a> · <a href="https://www.loves.com/locations/al/heflin/loves-travel-stop-heflin-818">Love’s #818 Heflin</a> · <a href="https://www.ta-petro.com/location/al/petro-gadsden/">Petro Gadsden #0352</a> · <a href="https://catscale.com/cat-scale-locator/">CAT Scale locator</a>. Checked {CHECKED_HUMAN}.</p>
+  <div class="related">
+    <h2>Related</h2>
+    <ul>
+      <li><a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 public scales (AL)</a></li>
+      <li><a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton / I-22 public scales (AL)</a></li>
+      <li><a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59 public scales (MS)</a></li>
+      <li><a href="/guides/ppm-weight-tickets/">How to get PPM weight tickets for a U-Haul move</a></li>
+      <li><a href="/guides/cat-scale-cost/">How much does a CAT Scale cost?</a></li>
+      <li><a href="/guides/tongue-weight/">How to weigh a travel trailer and check tongue weight</a></li>
+      <li><a href="/guides/uhaul-truck-weight/">How much does a U-Haul truck weigh?</a></li>
+      <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
+      <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
+      <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
+      <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
+      <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
+      <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
+    </ul>
+  </div>
+</div>
+</main>
+""" + map_script(cat)
+
 def hamilton_winfield_jasper_body():
     order_cat = [
         "loves-814-hamilton-al",
@@ -5146,6 +5219,7 @@ def hamilton_winfield_jasper_body():
   <div class="related">
     <h2>Related</h2>
     <ul>
+      <li><a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 public scales (AL)</a></li>
       <li><a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22 public scales (MS)</a></li>
       <li><a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 public scales (AL)</a></li>
       <li><a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59 public scales (MS)</a></li>
@@ -5214,12 +5288,13 @@ def eutaw_tuscaloosa_birmingham_body():
 
   <div class="box box-call">
     <h3>What we still need to verify</h3>
-    <p>Any dedicated public scale house in Greene, Tuscaloosa or Jefferson County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all eight stops, and store hours at the three TA / Petro stops. Not listed: the Pilot Dealer store #1534 at Exit 17 in Livingston (its own page lists no CAT Scale); Love’s #227 McCalla, whose own page marks it as limited services (held, same rule as other limited-services Love’s); and the Love’s Speedco in Cottondale (truck service only, no CAT Scale listed). Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. I-20 east of Birmingham (Love’s #530 Moody, TA Lincoln, Love’s #818 Heflin) is not on a page yet. Northwest on I-22 toward Memphis, see <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton</a>. West on I-20 / I-59 into Mississippi, see <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville</a>; north Mississippi on US-78 / I-22, see <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a>. Livestock policy everywhere.</p>
+    <p>Any dedicated public scale house in Greene, Tuscaloosa or Jefferson County with an operator page that sells walk-up weight certificates. CAT-scale staffing hours at all eight stops, and store hours at the three TA / Petro stops. Not listed: the Pilot Dealer store #1534 at Exit 17 in Livingston (its own page lists no CAT Scale); Love’s #227 McCalla, whose own page marks it as limited services (held, same rule as other limited-services Love’s); and the Love’s Speedco in Cottondale (truck service only, no CAT Scale listed). Independent truck stops publish no CAT Scale on a page of their own, so they are not listed. East on I-20 toward Atlanta, and northeast on I-59 to Gadsden, see <a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin / Gadsden</a>. Northwest on I-22 toward Memphis, see <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton</a>. West on I-20 / I-59 into Mississippi, see <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville</a>; north Mississippi on US-78 / I-22, see <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a>. Livestock policy everywhere.</p>
   </div>
   <p class="cite">Sources: <a href="https://www.loves.com/locations/al/eutaw/loves-travel-stop-eutaw-773">Love’s #773 Eutaw</a> · <a href="https://pilotcompany.com/locations/us/al/tuscaloosa/4416-skyland-blvd-e">Pilot #76 Tuscaloosa</a> · <a href="https://pilotcompany.com/locations/us/al/cottondale/3201-buttermilk-rd">ONE9 #4555 Cottondale</a> · <a href="https://www.ta-petro.com/location/al/ta-tuscaloosa/">TA Tuscaloosa #0016</a> · <a href="https://www.ta-petro.com/location/al/petro-bucksville/">Petro Bucksville #0319</a> · <a href="https://pilotcompany.com/locations/us/al/mccalla/6098-mcashan-dr">Flying J #601 McCalla</a> · <a href="https://www.ta-petro.com/location/al/ta-express-birmingham/">TA Express Birmingham #0947</a> · <a href="https://pilotcompany.com/locations/us/al/birmingham/224-daniel-payne-dr">Pilot #602 Birmingham</a> · <a href="https://catscale.com/cat-scale-locator/">CAT Scale locator</a>. Checked {CHECKED_HUMAN}.</p>
   <div class="related">
     <h2>Related</h2>
     <ul>
+      <li><a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 public scales (AL)</a></li>
       <li><a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper / Quinton / I-22 public scales (AL)</a></li>
       <li><a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville / I-20 · I-59 public scales (MS)</a></li>
       <li><a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo / US-78 · I-22 public scales (MS)</a></li>
@@ -7622,7 +7697,7 @@ def page_guide_uhaul_weigh_stations():
     <li>Texas: <a href="/el-paso-santa-teresa/">El Paso</a>, <a href="/amarillo/">Amarillo</a>, <a href="/fort-worth-denton/">Fort Worth / Denton</a>, <a href="/south-dallas-ellis-county/">South Dallas</a>, <a href="/rockwall-terrell-van/">Rockwall / Terrell</a>, <a href="/hillsboro-waco/">Waco</a>, <a href="/corsicana-buffalo-huntsville/">Corsicana / Huntsville</a>, <a href="/temple-belton-jarrell/">Temple / Belton</a>, <a href="/sulphur-springs-texarkana/">Sulphur Springs / Texarkana</a>, <a href="/tyler-winona/">Tyler</a></li>
     <li>Louisiana: <a href="/shreveport-bossier-minden/">Shreveport / Bossier / Minden</a> · <a href="/monroe-rayville-tallulah/">Monroe / Tallulah</a> · <a href="/boyce-opelousas-lafayette/">Boyce / Opelousas / Lafayette</a> · <a href="/lake-charles-vinton-egan/">Lake Charles / Vinton</a> · <a href="/baton-rouge-hammond-slidell/">Baton Rouge / Hammond / Slidell</a></li>
     <li>Mississippi: <a href="/gulfport-biloxi-moss-point/">Gulfport / Biloxi / Moss Point</a> · <a href="/vicksburg-jackson-canton/">Vicksburg / Jackson / Canton</a> · <a href="/meridian-toomsuba-sandersville/">Meridian / Toomsuba / Sandersville</a> · <a href="/olive-branch-new-albany-tupelo/">Olive Branch / New Albany / Tupelo</a> · <a href="/batesville-winona-indianola/">Batesville / Winona / Indianola</a></li>
-    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham</a> · <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper</a></li>
+    <li>Alabama: <a href="/eutaw-tuscaloosa-birmingham/">Eutaw / Tuscaloosa / Birmingham</a> · <a href="/hamilton-winfield-jasper/">Hamilton / Winfield / Jasper</a> · <a href="/moody-lincoln-heflin/">Moody / Lincoln / Heflin</a></li>
     <li>Utah, Idaho and the Northwest: <a href="/springville-salt-lake/">Salt Lake City</a>, <a href="/boise-treasure-valley/">Boise</a>, <a href="/portland-troutdale/">Portland</a>, <a href="/spokane-post-falls/">Spokane</a></li>
   </ul>
   <p>See <a href="/">all WeighHere areas</a>.</p>
@@ -9105,6 +9180,15 @@ def main():
         "fwd",
         "../",
         fort_worth_denton_body(),
+        leaflet,
+    )
+    write(
+        ROOT / "moody-lincoln-heflin" / "index.html",
+        "Moody / Lincoln / Heflin / Gadsden public scales — CAT on I-20 / I-59 | WeighHere",
+        "Five CAT Scales verified on operators’ own pages east of Birmingham, AL: Love’s #530 Moody, Pilot #497 and TA #0532 Lincoln, Love’s #818 Heflin on I-20, and Petro #0352 Gadsden on I-59.",
+        "mlh",
+        "../",
+        moody_lincoln_heflin_body(),
         leaflet,
     )
     write(
