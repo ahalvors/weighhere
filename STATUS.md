@@ -1,13 +1,14 @@
-# WeighHere status — 30 Nov 2026
+# WeighHere status — 1 Dec 2026
 
-Compiled evening PT 30 Nov 2026 (nightly ship).
+Compiled evening PT 1 Dec 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **412** | +5 CAT (Love’s #530 Moody; Pilot #497 Lincoln; TA #0532 Lincoln; Love’s #818 Heflin; Petro #0352 Gadsden). 345 rows typed `cat`. |
-| **Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL)** | **5** | **new 30 Nov — third Alabama page** |
+| **Total rows in `data/stations.json`** | **417** | +5 CAT (Pilot #1550 Cullman; Love’s #877 Cullman; Love’s #381 Falkville; Pilot #441 Decatur; Love’s #580 Tuscumbia). 350 rows typed `cat`. |
+| **Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL)** | **5** | **new 1 Dec — fourth Alabama page** |
+| Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL) | 5 | 30 Nov — third Alabama page |
 | Hamilton / Winfield / Jasper / Quinton / I-22 (AL) | 4 | 29 Nov — second Alabama page |
 | Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL) | 8 | 28 Nov — first Alabama page |
 | Batesville / Winona / Indianola / I-55 · US-82 (MS) | 3 | 27 Nov — fifth Mississippi page |
@@ -101,10 +102,25 @@ Compiled evening PT 30 Nov 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 348 | display_group cat, recounted 30 Nov (+5 Moody / Lincoln / Heflin / Gadsden) |
+| CAT / truck-stop cards | 353 | display_group cat, recounted 1 Dec (+5 Cullman / Falkville / Decatur / Tuscumbia) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Cullman / Falkville / Decatur / Tuscumbia** (`/cullman-falkville-decatur/`, title "CAT & Truck Scales near Cullman, Falkville, Decatur & Tuscumbia, AL" — H1 "Public scales near Cullman, Falkville, Decatur and Tuscumbia, Alabama"): fourth Alabama page — I-65 north of Birmingham to Decatur, plus Love’s Tuscumbia on US-72A in the Shoals. All five verified tonight (1 Dec) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open). Counties from the Census geocoder on operator coordinates (Cullman, Morgan, Colbert). Store lists: Love’s all-locations page (c1201/all.html — AL stores on I-65 north are Cullman and Falkville only; Tuscumbia on US-72A), Pilot AL directory (Cullman, Decatur only in north AL; no Athens), TA / Petro AL page (no north-AL stores).
+
+- **Pilot Travel Center #1550 Cullman** — 1600 County Road 437, Cullman AL 35055, I-65 Exit 304 — CAT (318); Open 24 Hours; RV-friendly flag; 72 truck spaces; page only publishes a truck-service phone → phone left null; geo 34.116643, -86.863208. County `cullman`.
+- **Love’s #877 Cullman** — 497 County Road 222, Cullman AL 35055, I-65 Exit 305 — CAT + RV dump / RV friendly parking / RV hookup, 3 back-in RV, propane, dog park, laundry, 82 truck spaces; Store Open 24-hours; (256) 615-6360; geo 34.129181, -86.864036. County `cullman`.
+- **Love’s #381 Falkville** — 64 E. Pike Rd., Falkville AL 35622, I-65 Exit 322 — CAT + RV dump / RV friendly parking, tire / light mechanical, propane, laundry, 84 truck spaces; Store Open 24-hours, Truck Care Open 24-hours; (256) 784-6106; geo 34.367333, -86.89353. County `morgan`.
+- **Pilot Travel Center #441 Decatur** — 3240 Point Mallard Parkway, Decatur AL 35603, I-65 Exit 334 — CAT (318); Open 24 Hours; RV-friendly flag; banner "Store enhancements underway - Some amenities temporarily unavailable" (noted on card, call ahead); (256) 353-5252; geo 34.538039, -86.910458. County `morgan`.
+- **Love’s #580 Tuscumbia** — 2048 Highway 20, Tuscumbia AL 35674, US-72A at Three Mile Lane — CAT + RV dump, 14 pull-thru + 22 back-in RV, tire / light mechanical, propane, dog park, laundry, 80 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (256) 383-8889; geo 34.697138, -87.635791. County `colbert`.
+- Not listed: Love’s #746 and #266 from the planning notes are Decatur **IL** and Ardmore **OK**, not Alabama — Love’s publishes no Decatur or Ardmore AL store. Pilot #298 Athens (I-65 Exit 351) appears only on third-party sites; Pilot’s own AL directory does not list Athens → not listed. No Love’s / Pilot / TA / Petro / Flying J store north of Decatur to the Tennessee line or in Huntsville. No dedicated public scale house with an operator page found in Cullman, Morgan or Colbert County. CAT-staffing hours unpublished at all five; livestock unknown.
+
+Wiring: new `cullman_falkville_decatur_body()` + `write()` in `build.py`, NAV (`cfd`), footer list, "Alabama:" hub lines on home/404 and guides extended, Eutaw page Related + gap text (I-65 north now linked), Hamilton and Moody pages Related, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 1 Dec 2026. Script: /workspace/wh-nightly/patch_1201.py (+ status_1201.py); cache /workspace/wh-nightly/c1201.
+
+Alabama gaps / next: **I-65 south / I-85** — Love’s #368 Clanton, Love’s #718 / Flying J Hope Hull (I-65 Exit 158), TA Montgomery, Petro Shorter, Love’s #577 Shorter, Pilot Tuskegee / Cusseta, Love’s #774 Smiths Station (unchecked) → candidate for a Clanton / Hope Hull / Montgomery / Shorter page. **Gulf** — TA Mobile, TA Robertsdale, Petro Dodge City, Pilot #75 Satsuma, Pilot #302 Theodore, Love’s #624 Prichard, #846 Irvington, #206 Loxley (unchecked). **South I-65** — Love’s #225 Evergreen. **Wiregrass** — Love’s #566 Ozark, Pilot Ozark / Dothan. Love’s #304 Steele (I-59 Exit 174, near Gadsden) unchecked — could join a future I-59 page. **Georgia line** — Pilot #312 Tallapoosa GA (unchecked). Mississippi leftovers: Love’s #639 Lake, #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (30 Nov)
 
 **Moody / Lincoln / Heflin / Gadsden** (`/moody-lincoln-heflin/`, title "CAT & Truck Scales near Moody, Lincoln, Heflin & Gadsden, AL" — H1 "Public scales near Moody, Lincoln, Heflin and Gadsden, Alabama"): third Alabama page — I-20 east of Birmingham to the Georgia line, plus Petro Gadsden on I-59 northeast. All five verified tonight (30 Nov) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "This location has limited services." banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open / Regular Business Operation, isDealer false; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (St. Clair, Talladega, Cleburne, Etowah). Store lists: Pilot AL directory (c1128/p_al.html — Lincoln has two stores, #497 and #1549; nothing in Oxford / Anniston), Love’s AL list from c1126/all.html (Moody, Heflin only on this stretch), TA / Petro AL page (c1128/ta_al.html — TA Lincoln, Petro Gadsden).
 

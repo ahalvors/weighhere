@@ -115,6 +115,7 @@ PLACES = {
     "eutaw-tuscaloosa-birmingham": ("Eutaw, Tuscaloosa & Birmingham, AL", "Alabama"),
     "hamilton-winfield-jasper": ("Hamilton, Winfield & Jasper, AL", "Alabama"),
     "moody-lincoln-heflin": ("Moody, Lincoln, Heflin & Gadsden, AL", "Alabama"),
+    "cullman-falkville-decatur": ("Cullman, Falkville, Decatur & Tuscumbia, AL", "Alabama"),
 }
 STATE_NAMES = {"CA": "California", "AZ": "Arizona", "NV": "Nevada", "UT": "Utah", "ID": "Idaho", "WA": "Washington", "OR": "Oregon"}
 
