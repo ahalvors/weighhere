@@ -321,6 +321,7 @@ def footer(rel="."):
         <li><a href="/guides/uhaul-weigh-stations/">U-Haul &amp; weigh stations</a></li>
         <li><a href="/guides/weight-certificate/">Weight certificates</a></li>
         <li><a href="/guides/car-weight-scales/">Weigh a car or pickup</a></li>
+        <li><a href="/guides/where-to-weigh-a-trailer/">Where to weigh a trailer</a></li>
         <li><a href="/ppm-dity-southern-california/">PPM / DITY</a></li>
         <li><a href="/horse-trailer/">Horse trailer</a></li>
         <li><a href="/dump-trailer/">Dump trailer / landfill</a></li>
@@ -3477,6 +3478,7 @@ def spokane_post_falls_i90_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3553,6 +3555,7 @@ def north_bend_ellensburg_i90_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3625,6 +3628,7 @@ def moses_lake_ritzville_i90_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3697,6 +3701,7 @@ def pasco_prosser_tri_cities_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3771,6 +3776,7 @@ def portland_troutdale_aurora_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3845,6 +3851,7 @@ def eugene_albany_roseburg_i5_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3918,6 +3925,7 @@ def ontario_baker_city_i84_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -3991,6 +3999,7 @@ def madras_klamath_falls_us97_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4063,6 +4072,7 @@ def biggs_boardman_stanfield_i84_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4134,6 +4144,7 @@ def medford_central_point_i5_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4206,6 +4217,7 @@ def gallup_milan_i40_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4279,6 +4291,7 @@ def albuquerque_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4357,6 +4370,7 @@ def las_cruces_deming_lordsburg_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4428,6 +4442,7 @@ def moriarty_santa_rosa_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4500,6 +4515,7 @@ def tucumcari_glenrio_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4640,6 +4656,7 @@ def el_paso_santa_teresa_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4715,6 +4732,7 @@ def van_horn_fort_stockton_pecos_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4795,6 +4813,7 @@ def odessa_midland_big_spring_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4870,6 +4889,7 @@ def sweetwater_abilene_cisco_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -4945,6 +4965,7 @@ def fort_worth_denton_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5017,6 +5038,7 @@ def corsicana_buffalo_huntsville_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5090,6 +5112,7 @@ def sulphur_springs_texarkana_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5162,6 +5185,7 @@ def cullman_falkville_decatur_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5234,6 +5258,7 @@ def moody_lincoln_heflin_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5306,6 +5331,7 @@ def hamilton_winfield_jasper_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5384,6 +5410,7 @@ def eutaw_tuscaloosa_birmingham_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5454,6 +5481,7 @@ def batesville_winona_indianola_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5526,6 +5554,7 @@ def olive_branch_new_albany_tupelo_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5599,6 +5628,7 @@ def meridian_toomsuba_sandersville_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5674,6 +5704,7 @@ def vicksburg_jackson_canton_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5748,6 +5779,7 @@ def gulfport_biloxi_moss_point_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5826,6 +5858,7 @@ def baton_rouge_hammond_slidell_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5897,6 +5930,7 @@ def lake_charles_vinton_egan_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -5973,6 +6007,7 @@ def boyce_opelousas_lafayette_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6045,6 +6080,7 @@ def monroe_rayville_tallulah_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6121,6 +6157,7 @@ def shreveport_bossier_minden_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6192,6 +6229,7 @@ def tyler_winona_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6268,6 +6306,7 @@ def rockwall_terrell_van_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6346,6 +6385,7 @@ def south_dallas_ellis_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6416,6 +6456,7 @@ def temple_belton_jarrell_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6492,6 +6533,7 @@ def hillsboro_waco_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6564,6 +6606,7 @@ def decatur_rhome_bridgeport_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6637,6 +6680,7 @@ def childress_wichita_falls_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6709,6 +6753,7 @@ def vega_dumas_dalhart_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6783,6 +6828,7 @@ def weatherford_fort_worth_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6859,6 +6905,7 @@ def amarillo_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -6930,6 +6977,7 @@ def clovis_hobbs_eunice_body():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
       <li><a href="/cat-2000-lb-minimum/">Why CAT has a 2,000 lb minimum</a></li>
@@ -7410,6 +7458,7 @@ def page_guide_ppm_tickets():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/cat-2000-lb-minimum/">CAT Scale 2,000 lb minimum</a></li>
       <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
     </ul>
@@ -7516,6 +7565,7 @@ def page_guide_tongue():
   <p>Hauling animals? Read <a href="/horse-trailer/">weighing a horse trailer</a> before you pull into a busy truck stop. And a highway weigh station is not where you go for this. See <a href="/public-scale-vs-weigh-station/">public scale vs highway weigh station</a>.</p>
 
   <h2>Find a scale near you</h2>
+  <p>Need the trailer’s own weight, or weighing a utility, boat, or car-hauler trailer? See <a href="/guides/where-to-weigh-a-trailer/">where to get a trailer weighed</a>.</p>
   <p>Every WeighHere listing links to its source. Popular areas for RV and trailer owners:</p>
   <ul>
     <li>California: <a href="/los-angeles/">Los Angeles County</a>, <a href="/inland-empire/">Inland Empire</a>, <a href="/san-diego/">San Diego</a>, <a href="/sacramento/">Sacramento</a>, <a href="/coachella/">Coachella Valley</a></li>
@@ -7657,6 +7707,7 @@ def page_guide_uhaul_weight():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
     </ul>
   </div>
@@ -7919,6 +7970,7 @@ def page_guide_cat_cost():
       <li><a href="/guides/uhaul-weigh-stations/">Do U-Haul trucks have to stop at weigh stations?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel at a CAT Scale</a></li>
       <li><a href="/cat-2000-lb-minimum/">CAT Scale 2,000 lb minimum</a></li>
       <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
@@ -7972,7 +8024,7 @@ def page_horse():
   <h2>Gear (no fake affiliate links)</h2>
   <p>Weight-distribution hitches, tongue-weight gauges, and portable wheel scales are sold at farm and hitch shops, including Tractor Supply. This guide page carries no affiliate links. Our scale pages include a small Amazon Associates “Towing gear” box of plain Amazon search links, disclosed on <a href="/disclosure.html">Affiliate Disclosure</a>. We are not inventing partner IDs or product IDs.</p>
   <p class="cite">Tractor Supply’s public affiliate program page: <a href="https://www.tractorsupply.com/tsc/cms/policies-information/affiliate-program">tractorsupply.com affiliate program</a></p>
-  <p><a href="/los-angeles/">LA County listings</a> · <a href="/cat-2000-lb-minimum/">Under 2,000 lb?</a></p>
+  <p><a href="/los-angeles/">LA County listings</a> · <a href="/cat-2000-lb-minimum/">Under 2,000 lb?</a> · <a href="/guides/where-to-weigh-a-trailer/">Where to get any trailer weighed</a></p>
 </div>
 </main>
 """
@@ -8026,6 +8078,7 @@ def page_dump():
     <p class="cite">Riverside County Waste Resources: <a href="https://rcwaste.org/routine-waste">rcwaste.org/routine-waste</a> · Miramar: <a href="https://www.sandiego.gov/environmental-services/miramar">sandiego.gov Miramar Landfill</a></p>
   </div>
 
+  <p>Weighing a different kind of trailer? See <a href="/guides/where-to-weigh-a-trailer/">where to get a trailer weighed</a>.</p>
   <h2>Three places people try</h2>
   <h3>1. Dedicated public scale house</h3>
   <p>Best first call when you need a California weighmaster certificate and you are not dumping. Certified Scales, Rawlins, Santa Fe Springs, Allstate (NoHo / Poway / Oceanside), Eckert’s San Marcos, Selma, Merced Highway 59, Colton Superior. Ask: Will you weigh a dump trailer / utility trailer with a pickup? Do I need an account? Printed certificate? Fee?</p>
@@ -8256,6 +8309,7 @@ def page_guide_weight_certificate():
       <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
       <li><a href="/ppm-dity-southern-california/">PPM / DITY weight tickets in Southern California</a></li>
       <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
     </ul>
   </div>
 </div>
@@ -8388,9 +8442,158 @@ def page_guide_car_weight():
       <li><a href="/guides/cat-scale-cost/">How much does a CAT Scale cost?</a></li>
       <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
       <li><a href="/guides/tongue-weight/">How to weigh a travel trailer and check tongue weight</a></li>
+      <li><a href="/guides/where-to-weigh-a-trailer/">Where can I get my trailer weighed?</a></li>
       <li><a href="/cat-2000-lb-minimum/">CAT Scale 2,000 lb minimum</a></li>
       <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
       <li><a href="/dump-trailer/">Dump trailer &amp; landfill scales</a></li>
+    </ul>
+  </div>
+</div>
+</main>
+"""
+
+
+GUIDE_TRAILER_FAQ = [
+    ("Where can I get my trailer weighed near me?",
+     "Two walk-up options take most trailers: a CAT Scale at a truck stop, where you weigh hooked to your tow vehicle with no appointment, or a dedicated public scale house. California's Division of Measurement Standards keeps a Public Scales Listing of privately owned facilities that offer truck-weighing services, by county. Landfills, quarries, and recycling yards have scales too, but they weigh their own customers' loads; call before you go. Highway weigh stations do not sell weights."),
+    ("How much does it cost to weigh a trailer?",
+     "At a CAT Scale, $15.25 for a first weigh and $5.25 for a reweigh at the same scale within 24 hours, per CAT's FAQ (checked 2 Dec 2026). In California, a CAT Weighmaster Certificate is $30.50 and $10.50; CAT says you need one if you are paid by weight or registering a vehicle with the DMV. Public scale houses set their own prices; Eckert's in San Marcos lists $10 for an empty and heavy weight on one ticket."),
+    ("Can I weigh a small utility trailer at a CAT Scale?",
+     "Usually, if it stays hooked to your truck or SUV. CAT says its scales are set to a 2,000 lb threshold for the vehicle or combination, and asks you to call its 24-hour Help Desk at 1-877-228-7225, ext. 6, if the vehicle or combination is estimated to be lighter than that. A tow vehicle plus trailer is normally well over 2,000 lb."),
+    ("How do I find out what my trailer weighs by itself?",
+     "Weigh the truck and trailer together, then weigh the tow vehicle alone with the trailer unhooked and parked where you are allowed to leave it. The difference between the two gross weights is the trailer's total weight. The trailer-axle number on platform 3 of a CAT Scale is only what the trailer's own axles carry; the rest is tongue weight resting on your hitch."),
+    ("Does my trailer need brakes in California?",
+     "California Vehicle Code 26302 requires brakes on at least two wheels for trailers manufactured and first registered after January 1, 1966 with a gross weight of 3,000 lb or more. Section 26303 sets the line at 1,500 lb (exclusive of passengers) for trailer coaches and camp trailers. Section 26304 says required power brakes on a trailer must apply automatically on breakaway. A scale tells you which side of those lines your loaded trailer is on."),
+    ("Do I need a weight certificate to register a trailer in California?",
+     "Not for most trailers. California DMV registers trailers under the Permanent Trailer Identification (PTI) program, and its commercial registration page says you declare the trailer's unladen weight on a Statement of Facts (REG 256), with no weight certificate. Trailer coaches and park trailers are excluded from PTI and are registered annually."),
+]
+
+
+def guide_trailer_faq_jsonld():
+    data = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in GUIDE_TRAILER_FAQ
+        ],
+    }
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def page_guide_trailer_weigh():
+    faq = "\n".join(f"  <h3>{e(q)}</h3>\n  <p>{e(a)}</p>" for q, a in GUIDE_TRAILER_FAQ)
+    return """
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker">Guide · Trailers · Public scales</p>
+    <h1>Where can I get my trailer weighed? Trailer scales near you</h1>
+    <p class="lede">Utility trailer, boat, car hauler, travel trailer, or a load of scrap: here is where you can actually get a trailer weighed, what it costs, how to get the trailer’s own weight instead of the whole rig, and the California brake, license, and registration lines the number is checked against. From CAT Scale, California DMV, CHP, the Vehicle Code, and federal label rules.</p>
+  </div>
+</section>
+<div class="wrap prose">
+  <div class="box box-call">
+    <p>This is a plain-language summary of official pages, read on 2 Dec 2026. It is not legal advice. Prices change, so call the scale before you drive. WeighHere is independent and not affiliated with CAT Scale, CDFA, the DMV, CHP, or any scale operator.</p>
+  </div>
+
+  <h2>The short answer</h2>
+  <ul>
+    <li><strong>Easiest walk-up:</strong> a <strong>CAT Scale</strong> at a truck stop. Stay hooked to your tow vehicle, no appointment. $15.25 for a first weigh, $5.25 for a reweigh at the same scale within 24 hours.</li>
+    <li><strong>Often cheapest:</strong> a dedicated <strong>public scale house</strong>. Each sets its own price; one in San Marcos lists $10 for an empty and heavy weight on one ticket.</li>
+    <li><strong>Maybe:</strong> landfills, quarries, and recycling yards weigh their own customers’ loads. Call first.</li>
+    <li><strong>No:</strong> a highway “trailer weigh station” is an enforcement site. It won’t sell you a weight.</li>
+  </ul>
+  <p class="cite">Sources: <a href="https://catscale.com/contact-us/faq/">CAT Scale FAQ, Q12, Q21, Q22</a> (prices checked 2 Dec 2026) · <a href="https://eckertsmoving.com/services/public-scale/">Eckert’s Moving &amp; Storage, public scale</a></p>
+
+  <h2>Where to get a trailer weighed</h2>
+  <table>
+    <thead><tr><th>Scale</th><th>Trailers?</th><th>What it costs</th></tr></thead>
+    <tbody>
+      <tr><td>CAT Scale at a truck stop</td><td>Yes, hooked up. CAT’s How To Weigh page has set-ups for truck and trailer, truck and fifth wheel, and truck and boat.</td><td>$15.25 first weigh, $5.25 reweigh. California Weighmaster Certificate: $30.50 / $10.50.</td></tr>
+      <tr><td>Dedicated public scale house</td><td>Usually; ask when you call.</td><td>Set by each operator. Eckert’s, San Marcos: $10 empty and heavy on one ticket; axle weights $10.</td></tr>
+      <tr><td>Landfill, quarry, recycling yard</td><td>Their own customers; call first</td><td>Not published as a walk-up weigh</td></tr>
+      <tr><td>Highway weigh station</td><td>Not for a ticket</td><td>n/a</td></tr>
+    </tbody>
+  </table>
+  <p>In California, the Division of Measurement Standards (part of CDFA) keeps a <a href="https://apps1.cdfa.ca.gov/publicscales/">Public Scales Listing</a>: privately owned facilities that offer truck-weighing services, sorted by county. California requires every business operating as a weighmaster, one that weighs and issues weight certificates, to be licensed. Outside California, use <a href="https://catscale.com/cat-scale-locator/">CAT’s locator</a> or the area pages below.</p>
+  <p class="cite">Sources: <a href="https://catscale.com/how-to-weigh/">CAT Scale, How To Weigh</a> · <a href="https://catscale.com/contact-us/faq/">CAT Scale FAQ, Q12, Q21</a> · <a href="https://apps1.cdfa.ca.gov/publicscales/">CDFA Public Scales Listing</a> · <a href="https://www.cdfa.ca.gov/dms/programs/wm/wm.html">CDFA Weighmaster Enforcement Program</a> · <a href="https://eckertsmoving.com/services/public-scale/">Eckert’s public scale</a></p>
+
+  <h2>Weighing a trailer at a CAT Scale</h2>
+  <p>CAT’s scale has three platforms. For a truck and trailer, CAT says the whole rig must be on the scale, with the steer axle (front wheels) on platform 1 and the drive or rear axle on platform 2. The trailer normally shows up on platform 3. The same goes for a fifth wheel and a boat trailer. You get axle weights and a gross weight; CAT does not weigh individual wheels.</p>
+  <p>CAT’s scales are set to a 2,000 lb threshold. That counts the whole vehicle or combination, so a light utility trailer behind a pickup or SUV is normally fine. If your vehicle or combination is estimated to be under 2,000 lb, CAT asks you to call its 24-hour Help Desk at 1-877-CAT-SCALE (228-7225), ext. 6, first. See <a href="/cat-2000-lb-minimum/">CAT’s 2,000 lb minimum</a>.</p>
+  <p>No appointment is needed. Pull on, press the intercom button, give your details, then go inside for the ticket. CAT tickets are legal documents and can’t be edited after they print, so check yours before you leave.</p>
+  <p class="cite">Sources: <a href="https://catscale.com/how-to-weigh/">CAT Scale, How To Weigh</a> · <a href="https://catscale.com/contact-us/faq/">CAT Scale FAQ, Q1, Q20, Q22</a></p>
+
+  <h2>How to get the trailer’s own weight</h2>
+  <p>The platform 3 number is <em>not</em> the whole trailer. It is what the trailer’s own axles carry. The rest of the trailer’s weight rests on your hitch as tongue (or pin) weight and shows up on platforms 1 and 2. To get the full trailer weight:</p>
+  <ol>
+    <li><strong>Weigh the combination</strong>, loaded the way you tow it.</li>
+    <li><strong>Unhook</strong> and park the trailer somewhere you are allowed to leave it.</li>
+    <li><strong>Weigh the tow vehicle alone</strong>, with the same people and fuel on board.</li>
+    <li><strong>Subtract:</strong> combination gross minus tow vehicle gross = total trailer weight.</li>
+  </ol>
+  <p>CAT’s $5.25 reweigh is written for the same vehicle on the same scale within 24 hours with the first ticket in hand, so ask the cashier whether your second weigh qualifies. For tongue weight and the hitch ratings, follow our <a href="/guides/tongue-weight/">tongue weight guide</a>.</p>
+  <p class="cite">Sources: <a href="https://catscale.com/how-to-weigh/">CAT Scale, How To Weigh</a> · <a href="https://catscale.com/contact-us/faq/">CAT Scale FAQ, Q12</a></p>
+
+  <h2>Read the trailer’s label first</h2>
+  <p>Federal rules require trailer makers to fix a certification label on the <strong>forward half of the left side</strong>, readable from outside. It shows the <strong>GVWR</strong> (the most the loaded trailer may weigh), a <strong>GAWR</strong> for each axle, the VIN, and the month and year it was built. Compare your scale numbers with it: total trailer weight against GVWR, and the platform 3 weight against the axle ratings added up.</p>
+  <p class="cite">Source: <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-567/section-567.4">49 CFR 567.4 (c), (d), (g)</a></p>
+
+  <h2>Why the number matters in California</h2>
+  <h3>Trailer brakes</h3>
+  <ul>
+    <li><strong>3,000 lb:</strong> trailers manufactured and first registered after January 1, 1966 with a gross weight of 3,000 lb or more need brakes on at least two wheels (CVC 26302(b)).</li>
+    <li><strong>6,000 lb:</strong> trailers with a gross weight of 6,000 lb or more operated at 20 mph or more must have brakes (CVC 26302(a)).</li>
+    <li><strong>1,500 lb:</strong> trailer coaches and camp trailers need brakes on at least two wheels at 1,500 lb or more, not counting passengers (CVC 26303).</li>
+    <li><strong>Breakaway:</strong> required power brakes on a trailer must apply automatically if it breaks away and hold it for at least 15 minutes (CVC 26304).</li>
+  </ul>
+  <p>Those are <em>gross</em> weights: the trailer and what is on it. A boat that is well under 3,000 lb on its own can cross that line once the trailer, motor, fuel, and gear are added. Only a scale tells you.</p>
+  <p class="cite">Sources: <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&amp;sectionNum=26302.">CVC 26302</a> · <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&amp;sectionNum=26303.">CVC 26303</a> · <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&amp;sectionNum=26304.">CVC 26304</a></p>
+  <h3>Your driver’s license</h3>
+  <p>California DMV says a Class C license lets you tow a single vehicle with a GVWR of 10,000 lb or less. With a tow vehicle of 4,000 lb or more unladen, it also covers a trailer coach or fifth-wheel travel trailer under 10,000 lb GVWR, and a fifth-wheel between 10,000 and 15,000 lb GVWR with an endorsement, when the towing is not for compensation. Above that you need a noncommercial Class A. CHP’s bulletin on towing licenses says it uses the GVWR or the actual gross weight, whichever is greater, and that a trailer may be weighed to find its actual weight.</p>
+  <p class="cite">Sources: <a href="https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/">California DMV, Driver’s Licenses</a> · <a href="https://www.chp.ca.gov/CommercialVehicleSectionSite/Documents/IB%20California%20Driver%20License%20Requirements%20for%20Towing%20Trailers.pdf">CHP Information Bulletin, California Driver License Requirements for Towing Trailers (PDF)</a></p>
+  <h3>Registration</h3>
+  <p>California registers most trailers under the Permanent Trailer Identification (PTI) program. DMV says you declare a PTI trailer’s unladen weight on a Statement of Facts (REG 256), <strong>with no weight certificate</strong>. Trailer coaches and park trailers are left out of PTI and registered every year. Don’t pay for a weighmaster certificate for a PTI trailer unless someone asks for one; a plain weigh gives you an honest empty weight to declare. For when DMV <em>does</em> want a certificate, see our <a href="/guides/weight-certificate/">weight certificate guide</a>.</p>
+  <p class="cite">Sources: <a href="https://www.dmv.ca.gov/portal/vehicle-registration/new-registration/commercial-vehicle-registration/">California DMV, Commercial Vehicle Registration (How to Register Trailers)</a> · <a href="https://www.dmv.ca.gov/portal/handbook/vehicle-industry-registration-procedures-manual-2/commercial-vehicles/weight-exceptions/">DMV manual 13.150, Weight Exceptions</a></p>
+
+  <h2>“Trailer weigh station near me”: not the place</h2>
+  <p>Search maps for “weigh station” and you get state enforcement sites. In California those are the CHP’s Commercial Vehicle Enforcement Facilities. Signs tell you which vehicles must enter when they are open. They check vehicles; they do not sell tickets. If you are towing with a rental truck, read <a href="/guides/uhaul-weigh-stations/">do U-Haul trucks have to stop at weigh stations?</a> For the difference in plain terms, see <a href="/public-scale-vs-weigh-station/">public scale vs highway weigh station</a>.</p>
+  <p class="cite">Source: <a href="https://dot.ca.gov/programs/traffic-operations/cvef/weigh-stations">Caltrans, Weigh-Stations (Enforcement Facilities)</a></p>
+
+  <h2>Tips by trailer type</h2>
+  <ul>
+    <li><strong>Travel trailer:</strong> weigh hooked and unhooked to get tongue weight. See <a href="/guides/tongue-weight/">how to weigh a travel trailer</a>.</li>
+    <li><strong>Fifth wheel or motorhome with a toad:</strong> see <a href="/how-to-weigh-an-rv/">how to weigh an RV or fifth-wheel</a>.</li>
+    <li><strong>Horse or stock trailer:</strong> ask whether the scale takes live animals before you load. See <a href="/horse-trailer/">weighing a horse trailer</a>.</li>
+    <li><strong>Dump, landscape, or scrap load:</strong> a landfill gate weighs disposal traffic, not walk-ups. See <a href="/dump-trailer/">dump trailer &amp; landfill scales</a>.</li>
+    <li><strong>Boat, car hauler, or utility trailer:</strong> CAT’s “truck &amp; boat” set-up is the same as any bumper-pull: tow vehicle on 1 and 2, trailer on 3.</li>
+    <li><strong>Moving with a trailer for a PPM:</strong> you need certified empty and full tickets. See <a href="/guides/ppm-weight-tickets/">PPM weight tickets</a>.</li>
+  </ul>
+
+  <h2>Find a trailer scale near you</h2>
+  <p>Dedicated public scale houses we list (call to confirm hours and price):</p>
+  <ul>
+    <li><a href="/los-angeles/#rawlins-public-scales">Rawlins Public Scales</a>, <a href="/los-angeles/#santa-fe-springs-public-scale">Santa Fe Springs Public Scale</a>, and <a href="/los-angeles/#allstate-logistics-noho">Allstate Logistics, North Hollywood</a> in Los Angeles County</li>
+    <li><a href="/san-diego/#eckerts-public-scale-san-marcos">Eckert’s public scale, San Marcos</a> and <a href="/san-diego/#allstate-logistics-poway">Allstate Logistics, Poway</a> in San Diego County</li>
+    <li><a href="/fresno/#selma-certified-public-scale">Selma Certified Public Scale</a> and <a href="/merced/#highway-59-scales-merced">Highway 59 Scales, Merced</a> in the Central Valley</li>
+  </ul>
+  <p>CAT Scales by area: <a href="/inland-empire/">Inland Empire</a>, <a href="/orange-county/">Orange County</a>, <a href="/sacramento/">Sacramento</a>, <a href="/bakersfield/">Bakersfield</a>, <a href="/grapevine/">Grapevine / I-5</a>, <a href="/phoenix/">Phoenix</a>, <a href="/las-vegas/">Las Vegas</a>, <a href="/reno-sparks/">Reno / Sparks</a>, <a href="/springville-salt-lake/">Salt Lake</a>, <a href="/boise-treasure-valley/">Boise</a>, <a href="/portland-troutdale/">Portland</a>, <a href="/fort-worth-denton/">Fort Worth</a>, and <a href="/">every WeighHere area</a>.</p>
+
+  <h2>Frequently asked questions</h2>
+""" + faq + """
+
+  <div class="related">
+    <h2>Related</h2>
+    <ul>
+      <li><a href="/guides/tongue-weight/">How to weigh a travel trailer and check tongue weight</a></li>
+      <li><a href="/guides/cat-scale-cost/">How much does a CAT Scale cost?</a></li>
+      <li><a href="/guides/car-weight-scales/">How to weigh your car or pickup truck</a></li>
+      <li><a href="/guides/weight-certificate/">Where to get a certified weight certificate near you</a></li>
+      <li><a href="/how-to-weigh-an-rv/">How to weigh an RV or fifth-wheel</a></li>
+      <li><a href="/horse-trailer/">Weighing a horse trailer</a></li>
+      <li><a href="/dump-trailer/">Dump trailer &amp; landfill scales</a></li>
+      <li><a href="/public-scale-vs-weigh-station/">Public scale vs highway weigh station</a></li>
     </ul>
   </div>
 </div>
@@ -9708,6 +9911,16 @@ def main():
         "../../",
         page_guide_uhaul_weight(),
         guide_uhaul_faq_jsonld(),
+        gear=False,
+    )
+    write(
+        ROOT / "guides" / "where-to-weigh-a-trailer" / "index.html",
+        "Where Can I Get My Trailer Weighed? Trailer Scales Near You | WeighHere",
+        "Where to get a trailer weighed near you: CAT Scales and public scale houses, what it costs, how to get the trailer's own weight, and California brake and license limits.",
+        "trailerweigh",
+        "../../",
+        page_guide_trailer_weigh(),
+        guide_trailer_faq_jsonld(),
         gear=False,
     )
     write(
