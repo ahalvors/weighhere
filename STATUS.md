@@ -1,13 +1,14 @@
-# WeighHere status — 1 Dec 2026
+# WeighHere status — 2 Dec 2026
 
-Compiled evening PT 1 Dec 2026 (nightly ship).
+Compiled evening PT 2 Dec 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **417** | +5 CAT (Pilot #1550 Cullman; Love’s #877 Cullman; Love’s #381 Falkville; Pilot #441 Decatur; Love’s #580 Tuscumbia). 350 rows typed `cat`. |
-| **Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL)** | **5** | **new 1 Dec — fourth Alabama page** |
+| **Total rows in `data/stations.json`** | **426** | +9 CAT (Love’s #368 Clanton; TA Montgomery #0539; Love’s #718 Hope Hull; Flying J #604 Hope Hull; Love’s #577 Shorter; Petro Shorter #0505; Pilot #1436 Tuskegee; ONE9 Dealer #1365 Cusseta; Love’s #774 Smiths Station). 359 rows typed `cat`. |
+| **Clanton / Hope Hull / Montgomery / Shorter / I-65 · I-85 (AL)** | **9** | **new 2 Dec — fifth Alabama page** |
+| Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL) | 5 | 1 Dec — fourth Alabama page |
 | Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL) | 5 | 30 Nov — third Alabama page |
 | Hamilton / Winfield / Jasper / Quinton / I-22 (AL) | 4 | 29 Nov — second Alabama page |
 | Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL) | 8 | 28 Nov — first Alabama page |
@@ -102,10 +103,29 @@ Compiled evening PT 1 Dec 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 353 | display_group cat, recounted 1 Dec (+5 Cullman / Falkville / Decatur / Tuscumbia) |
+| CAT / truck-stop cards | 362 | display_group cat, recounted 2 Dec (+9 Clanton / Hope Hull / Montgomery / Shorter) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Clanton / Hope Hull / Montgomery / Shorter** (`/clanton-montgomery-shorter/`, title "CAT & Truck Scales near Clanton, Hope Hull, Montgomery & Shorter, AL" — H1 "Public scales near Clanton, Montgomery, Shorter and Auburn, Alabama"): fifth Alabama page — I-65 south of Birmingham through Montgomery to Hope Hull, I-85 east from Montgomery toward the Georgia line, plus Love’s Smiths Station on US-280 / US-431. All nine verified tonight (2 Dec) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary line of business, status Open / Regular Business Operation, no store-work banner; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (Chilton, Montgomery, Lowndes, Macon, Chambers, Lee — note both Hope Hull Exit 158 stops geocode to Lowndes, not Montgomery). Store lists: Love’s all-locations page (c1201/all.html — Clanton, Hope Hull, Shorter, Smiths Station on this stretch), Pilot AL directory (c1201/pal.html — Hope Hull, Tuskegee, Cusseta; no Montgomery / Clanton / Auburn store), TA / Petro AL page (TA Montgomery, Petro Shorter). Pages cached in /workspace/wh-nightly/c1202.
+
+- **Love’s #368 Clanton** — 300 Arby Dr, Clanton AL 35046, I-65 Exit 208 — CAT + RV dump / RV mechanical / RV tires, tire / light mechanical, propane, dog park, 65 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (205) 755-8104; geo 32.844151, -86.591963. County `chilton`.
+- **TA Montgomery #0539** — 980 West South Blvd, Montgomery AL 36105, I-65 Exit 168 — CAT Scale + laundry, 2-bay truck service (6 a.m.–11 p.m.); page says Open 24 Hours → `hours_24h` yes; no RV dump listed; (334) 288-3700; geo 32.32746, -86.33221. County `montgomery`.
+- **Love’s #718 Hope Hull** — 1127 Tyson Rd, Hope Hull AL 36043, I-65 Exit 158 — CAT + Speedco + RV dump / RV friendly parking / RV oil change / RV mechanical / RV tires, propane, dog park, laundry, 85 truck spaces; Store Open 24-hours, Truck Care Open 24-hours; (334) 280-0009; geo 32.19624, -86.415235. County `lowndes`.
+- **Flying J Travel Center #604 Hope Hull** — 900 Tyson Rd, Hope Hull AL 36043, I-65 Exit 158 — CAT (318) in primary Flying J LOB + Southern Tire Mart; Open 24 Hours; RV-friendly flag; (334) 613-0212; geo 32.194557, -86.420349. County `lowndes`.
+- **Love’s #577 Shorter** — 431 Main St., Shorter AL 36075, I-85 Exit 22 — CAT + Speedco + RV dump / RV oil change / RV mechanical / RV tires, propane exchange, dog park, 83 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (334) 725-1355; geo 32.404387, -85.956505. County `macon`.
+- **Petro Shorter #0505** — 428 Main St, Shorter AL 36075, I-85 Exit 22 — CAT Scale + laundry + pet area; page says Open 24 Hours → yes; no RV dump listed; (334) 727-3354; geo 32.4056, -85.9556. County `macon`.
+- **Pilot Travel Center #1436 Tuskegee** — 3680 AL-81, Tuskegee AL 36083, I-85 Exit 38 — CAT (318); Open 24 Hours; company store (isDealer false); not flagged RV-friendly; (334) 226-4071; geo 32.47131, -85.68971. County `macon`.
+- **ONE9 Dealer #1365 Cusseta** — 5495 Co Rd 388, Cusseta AL 36852, I-85 Exit 70 — CAT (318) in primary ONE9 Dealer LOB (dealer-run, flagged on card/hours note; same treatment as prior ONE9 / Pilot Dealer rows with 318); Open 24 Hours; not RV-flagged; (334) 476-4505; geo 32.74534, -85.27842. County `chambers`.
+- **Love’s #774 Smiths Station** — 747 Lee Road 248, Smiths Station AL 36877, US-280 / US-431 at Lee Road 248 — CAT + RV dump / RV friendly parking, propane exchange, dog park, laundry, EV DCFC, 62 truck spaces; Store Open 24-Hours (no Truck Care); (334) 291-3059; geo 32.536993, -85.082484. County `lee`.
+- Not listed / not found: no Love’s / Pilot / TA / Petro store in Prattville, Montgomery north, Auburn or Opelika proper, or on I-65 between Hope Hull and Evergreen. No dedicated public scale house with an operator page found in any of the six counties. CAT-staffing hours unpublished at all nine; livestock unknown; Pilot truck-parking counts not stated.
+
+Wiring: new `clanton_montgomery_shorter_body()` + `write()` in `build.py`, NAV (`cms`), footer list, "Alabama:" hub lines on home/404 and guides extended, Eutaw page Related + gap text (I-65 south / I-85 now linked), Cullman page Related + gap text, Hamilton and Moody pages Related, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 2 Dec 2026. Script: /workspace/wh-nightly/patch_1202.py (+ status_1202.py); cache /workspace/wh-nightly/c1202.
+
+Alabama gaps / next: **Gulf** — TA Mobile, TA Robertsdale, Petro Dodge City, Pilot #75 Satsuma, Pilot #302 Theodore, Love’s #624 Prichard, #846 Irvington, #206 Loxley (unchecked) → candidate for a Mobile / Baldwin page. **South I-65** — Love’s #225 Evergreen (unchecked; could join the Gulf page). **Wiregrass** — Love’s #566 Ozark, Pilot Ozark / Dothan (unchecked). Love’s #304 Steele (I-59 Exit 174, near Gadsden) unchecked — could join a future I-59 page. **Georgia line** — Pilot #312 Tallapoosa GA (unchecked). Mississippi leftovers: Love’s #639 Lake, #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (1 Dec)
 
 **Cullman / Falkville / Decatur / Tuscumbia** (`/cullman-falkville-decatur/`, title "CAT & Truck Scales near Cullman, Falkville, Decatur & Tuscumbia, AL" — H1 "Public scales near Cullman, Falkville, Decatur and Tuscumbia, Alabama"): fourth Alabama page — I-65 north of Birmingham to Decatur, plus Love’s Tuscumbia on US-72A in the Shoals. All five verified tonight (1 Dec) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open). Counties from the Census geocoder on operator coordinates (Cullman, Morgan, Colbert). Store lists: Love’s all-locations page (c1201/all.html — AL stores on I-65 north are Cullman and Falkville only; Tuscumbia on US-72A), Pilot AL directory (Cullman, Decatur only in north AL; no Athens), TA / Petro AL page (no north-AL stores).
 
