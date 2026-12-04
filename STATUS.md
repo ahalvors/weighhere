@@ -1,13 +1,14 @@
-# WeighHere status — 2 Dec 2026
+# WeighHere status — 3 Dec 2026
 
-Compiled evening PT 2 Dec 2026 (nightly ship).
+Compiled evening PT 3 Dec 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **426** | +9 CAT (Love’s #368 Clanton; TA Montgomery #0539; Love’s #718 Hope Hull; Flying J #604 Hope Hull; Love’s #577 Shorter; Petro Shorter #0505; Pilot #1436 Tuskegee; ONE9 Dealer #1365 Cusseta; Love’s #774 Smiths Station). 359 rows typed `cat`. |
-| **Clanton / Hope Hull / Montgomery / Shorter / I-65 · I-85 (AL)** | **9** | **new 2 Dec — fifth Alabama page** |
+| **Total rows in `data/stations.json`** | **433** | +7 CAT (Love’s #225 Evergreen; Pilot #75 Satsuma; Love’s #624 Prichard; TA Mobile #0054 Grand Bay; Love’s #846 Irvington; Pilot #302 Theodore; TA Robertsdale #0989). 366 rows typed `cat`. |
+| **Mobile / Satsuma / Theodore / Robertsdale / Evergreen / I-10 · I-65 (AL)** | **7** | **new 3 Dec — sixth Alabama page** |
+| Clanton / Hope Hull / Montgomery / Shorter / I-65 · I-85 (AL) | 9 | 2 Dec — fifth Alabama page |
 | Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL) | 5 | 1 Dec — fourth Alabama page |
 | Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL) | 5 | 30 Nov — third Alabama page |
 | Hamilton / Winfield / Jasper / Quinton / I-22 (AL) | 4 | 29 Nov — second Alabama page |
@@ -103,10 +104,27 @@ Compiled evening PT 2 Dec 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 362 | display_group cat, recounted 2 Dec (+9 Clanton / Hope Hull / Montgomery / Shorter) |
+| CAT / truck-stop cards | 369 | display_group cat, recounted 3 Dec (+7 Mobile / Theodore / Robertsdale / Evergreen) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Mobile / Theodore / Robertsdale / Evergreen** (`/mobile-theodore-robertsdale/`, title "CAT & Truck Scales near Mobile, Theodore, Robertsdale & Evergreen, AL" — H1 "Public scales near Mobile, Theodore, Robertsdale and Evergreen, Alabama"): sixth Alabama page — the Gulf Coast on I-10 from the Mississippi line across Mobile Bay to Baldwin County, plus I-65 south from Evergreen into Mobile. All seven verified tonight (3 Dec) on operators’ own pages (Love’s: `CAT Scales` in the store amenity list, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open; TA: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (Conecuh, Mobile, Baldwin). Store lists: Love’s all-locations page (c1201/all.html — Evergreen, Prichard, Irvington, Loxley on this stretch), Pilot AL directory (c1201/pal.html — Satsuma, Theodore only on the Gulf), TA / Petro AL page (TA Mobile, TA Robertsdale). Pages cached in /workspace/wh-nightly/c1203.
+
+- **Love’s #225 Evergreen** — 16101 Highway 84, Evergreen AL 36401, I-65 Exit 93 — CAT + RV friendly parking / RV hookup / 7 RV spots (no RV dump listed), tire / light mechanical, propane, dog park, laundry, 148 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (251) 578-4496; geo 31.419105, -87.00765. County `conecuh`.
+- **Pilot Travel Center #75 Satsuma** — 6109 US-43 S, Satsuma AL 36572, I-65 Exit 19 — CAT (318) in primary Pilot LOB + Southern Tire Mart; Open 24 Hours; RV-friendly flag; status Regular Business Operation; (251) 679-6260; geo 30.872861, -88.046869. County `mobile`.
+- **Love’s #624 Prichard** — 2600 W I-65 Service Rd N, Prichard AL 36612, I-65 Exit 8 — CAT + RV dump / RV friendly parking, tire / light mechanical, propane, dog park, 73 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (251) 330-2991; geo 30.742, -88.1108. County `mobile`.
+- **TA Mobile #0054** — 9201 Grand Bay, Grand Bay AL 36541, I-10 Exit 4 — CAT Scale + laundry, permit services, pet area; 5-bay truck service around the clock; no store-hours statement (fuel 24/7 blurb only) → `hours_24h` unknown; no RV dump listed; (251) 865-6175; geo 30.4985, -88.3336. County `mobile`.
+- **Love’s #846 Irvington** — 8400 County Farm Rd, Irvington AL 36544, I-10 Exit 10 — CAT + Speedco + RV dump / RV friendly parking, tire / light mechanical, propane, dog park, laundry, 105 truck spaces; Store and Truck Care Open 24-hours; (334) 453-6030; geo 30.531819, -88.23788. County `mobile`.
+- **Pilot Travel Center #302 Theodore** — 6955 Theodore Dawes Rd, Theodore AL 36582, I-10 Exit 13 — CAT (318); Open 24 Hours; RV-friendly flag; banner "Store enhancements underway - Some amenities temporarily unavailable" (noted on card, call ahead); (251) 653-8834; geo 30.55941, -88.205244. County `mobile`.
+- **TA Robertsdale #0989** — 27801 County Road 64, Robertsdale AL 36567, I-10 Exit 53 — CAT Scale + laundry, pet area, propane fill; 3-bay truck service 6 a.m.–11 p.m.; no store-hours statement → `hours_24h` unknown; no RV dump listed; (251) 960-1150; geo 30.63035, -87.61585. County `baldwin`.
+- Not listed: **Love’s #206 Loxley** (126 E Flying K Rd, I-10 Exit 44) — CAT Scales listed but own page shows "This location has limited services" banner → held (same rule as McCalla / Holly Springs). **Petro Dodge City #0485** is actually Hanceville AL (426 AL-69 S, I-65 Exit 299, Cullman County) — CAT Scale + Open 24 Hours on its own page tonight; not a Gulf stop, so it belongs on `/cullman-falkville-decatur/` (add next). No Love’s / Pilot / TA / Petro store in Daphne, Spanish Fort, Foley, Gulf Shores, Bay Minette, or on I-65 between Evergreen and Satsuma. No dedicated public scale house with an operator page found in Mobile, Baldwin or Conecuh County. CAT-staffing hours unpublished at all seven; livestock unknown; Pilot / TA truck-parking counts not stated.
+
+Wiring: new `mobile_theodore_robertsdale_body()` + `write()` in `build.py`, NAV (`mtr`), footer list, "Alabama:" hub lines on home/404 and guides extended, Clanton page Related + gap text (I-65 south to Mobile now linked), Gulfport MS page Related + gap text (I-10 east into Alabama now linked), Eutaw, Cullman, Hamilton and Moody pages Related, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county text. `CHECKED_HUMAN` → 3 Dec 2026. Script: /workspace/wh-nightly/patch_1203.py (+ status_1203.py); cache /workspace/wh-nightly/c1203.
+
+Alabama gaps / next: **Petro Dodge City #0485** (Hanceville, I-65 Exit 299 — CAT verified 3 Dec) → add to the Cullman page. **Wiregrass** — Love’s #566 Ozark, Pilot #1481 Ozark (US-231), Pilot #603 Dothan (Ross Clark Cir) (unchecked) → candidate for an Ozark / Dothan page. **Love’s #206 Loxley** — re-check for limited-services banner. Love’s #304 Steele (I-59 Exit 174, near Gadsden) unchecked — could join a future I-59 page. Love’s #227 McCalla still held. **Georgia line** — Pilot #312 Tallapoosa GA (I-20 Exit 5, unchecked). Mississippi leftovers: Love’s #639 Lake, #677 West Point, #799 Walnut, #699 Magee (CAT, full).
+
+## Previous ship detail (2 Dec)
 
 **Clanton / Hope Hull / Montgomery / Shorter** (`/clanton-montgomery-shorter/`, title "CAT & Truck Scales near Clanton, Hope Hull, Montgomery & Shorter, AL" — H1 "Public scales near Clanton, Montgomery, Shorter and Auburn, Alabama"): fifth Alabama page — I-65 south of Birmingham through Montgomery to Hope Hull, I-85 east from Montgomery toward the Georgia line, plus Love’s Smiths Station on US-280 / US-431. All nine verified tonight (2 Dec) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary line of business, status Open / Regular Business Operation, no store-work banner; TA / Petro: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (Chilton, Montgomery, Lowndes, Macon, Chambers, Lee — note both Hope Hull Exit 158 stops geocode to Lowndes, not Montgomery). Store lists: Love’s all-locations page (c1201/all.html — Clanton, Hope Hull, Shorter, Smiths Station on this stretch), Pilot AL directory (c1201/pal.html — Hope Hull, Tuskegee, Cusseta; no Montgomery / Clanton / Auburn store), TA / Petro AL page (TA Montgomery, Petro Shorter). Pages cached in /workspace/wh-nightly/c1202.
 

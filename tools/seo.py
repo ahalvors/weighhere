@@ -117,6 +117,7 @@ PLACES = {
     "moody-lincoln-heflin": ("Moody, Lincoln, Heflin & Gadsden, AL", "Alabama"),
     "cullman-falkville-decatur": ("Cullman, Falkville, Decatur & Tuscumbia, AL", "Alabama"),
     "clanton-montgomery-shorter": ("Clanton, Hope Hull, Montgomery & Shorter, AL", "Alabama"),
+    "mobile-theodore-robertsdale": ("Mobile, Theodore, Robertsdale & Evergreen, AL", "Alabama"),
 }
 STATE_NAMES = {"CA": "California", "AZ": "Arizona", "NV": "Nevada", "UT": "Utah", "ID": "Idaho", "WA": "Washington", "OR": "Oregon"}
 
