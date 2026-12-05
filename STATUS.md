@@ -1,15 +1,16 @@
-# WeighHere status — 3 Dec 2026
+# WeighHere status — 4 Dec 2026
 
-Compiled evening PT 3 Dec 2026 (nightly ship).
+Compiled evening PT 4 Dec 2026 (nightly ship).
 
 ## Listing counts
 
 | Bucket | Count | Notes |
 |---|---|---|
-| **Total rows in `data/stations.json`** | **433** | +7 CAT (Love’s #225 Evergreen; Pilot #75 Satsuma; Love’s #624 Prichard; TA Mobile #0054 Grand Bay; Love’s #846 Irvington; Pilot #302 Theodore; TA Robertsdale #0989). 366 rows typed `cat`. |
-| **Mobile / Satsuma / Theodore / Robertsdale / Evergreen / I-10 · I-65 (AL)** | **7** | **new 3 Dec — sixth Alabama page** |
+| **Total rows in `data/stations.json`** | **436** | +3 CAT (Love’s #566 Ozark; Flying J #603 Dothan; Petro Dodge City #0485 Hanceville → Cullman page). 369 rows typed `cat`. |
+| **Ozark / Dothan / Wiregrass / US-231 (AL)** | **2** | **new 4 Dec — seventh Alabama page** |
+| Mobile / Satsuma / Theodore / Robertsdale / Evergreen / I-10 · I-65 (AL) | 7 | 3 Dec — sixth Alabama page (Love’s #206 Loxley rechecked 4 Dec — still limited-services, held) |
 | Clanton / Hope Hull / Montgomery / Shorter / I-65 · I-85 (AL) | 9 | 2 Dec — fifth Alabama page |
-| Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL) | 5 | 1 Dec — fourth Alabama page |
+| Cullman / Falkville / Decatur / Tuscumbia / I-65 · US-72 (AL) | 6 | 1 Dec — fourth Alabama page; +Petro Dodge City #0485 Hanceville on 4 Dec |
 | Moody / Lincoln / Heflin / Gadsden / I-20 · I-59 (AL) | 5 | 30 Nov — third Alabama page |
 | Hamilton / Winfield / Jasper / Quinton / I-22 (AL) | 4 | 29 Nov — second Alabama page |
 | Eutaw / Tuscaloosa / McCalla / Birmingham / I-20 · I-59 · I-65 (AL) | 8 | 28 Nov — first Alabama page |
@@ -104,10 +105,23 @@ Compiled evening PT 3 Dec 2026 (nightly ship).
 | Moriarty / Santa Rosa / I-40 (NM) | 3 | shipped 27 Oct |
 | Las Cruces / Deming / Lordsburg / I-10 (NM) | 7 | shipped 28 Oct |
 | **Tucumcari / Glenrio / I-40 (NM)** | **2** | **page 29 Oct** — Love’s #262 Tucumcari (I-40 Exit 333), TA Glenrio #0471 (Exit 369) |
-| CAT / truck-stop cards | 369 | display_group cat, recounted 3 Dec (+7 Mobile / Theodore / Robertsdale / Evergreen) |
+| CAT / truck-stop cards | 372 | display_group cat, recounted 4 Dec (+2 Ozark / Dothan, +1 Petro Hanceville on Cullman) |
 | Enforcement do-not-go | 2 | unchanged |
 
 ## What shipped tonight
+
+**Ozark / Dothan / Wiregrass** (`/ozark-dothan/`, title "CAT & Public Truck Scales near Ozark & Dothan, AL" — H1 "Public scales near Ozark and Dothan, Alabama"): seventh Alabama page — US-231 / US-431 in southeast Alabama. Both verified tonight (4 Dec) on operators’ own pages (Love’s: `CAT Scales` in amenities, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary Flying J line of business, status Open / Regular Business Operation, no store-work banner). Counties from the Census geocoder on operator coordinates (Dale, Houston). Store lists: Love’s all-locations page (only #566 in the Wiregrass), Pilot AL directory (Ozark #1481 and Dothan #603 only), TA / Petro AL page (none in SE Alabama). Pages cached in /workspace/wh-nightly/c1204.
+
+- **Love’s #566 Ozark** — 3771 S US Highway 231, Ozark AL 36360, US-231 at AL-123 — CAT + RV dump / RV friendly parking, tire / light mechanical, bulk propane + exchange, dog park, 68 truck spaces; Store Open 24-hours, Truck Care 6 a.m.–11 p.m.; (334) 445-0323; geo 31.427267, -85.619824. County `dale`.
+- **Flying J Travel Center #603 Dothan** — 2190 Ross Clark Cir, Dothan AL 36301, US-231 & US-431 — CAT (318) in primary Flying J LOB + RV dump station, RV parking spaces, bulk / cylinder propane, public laundry, Denny’s; Open 24 Hours; RV-friendly flag; (334) 792-5152; geo 31.191843, -85.400127. County `houston`. (Brief called it "Pilot #603" — the page brands it Flying J.)
+- **Petro Dodge City #0485 (Hanceville)** → added to `/cullman-falkville-decatur/` (now 6) — 426 Alabama Highway 69 S, Hanceville AL 35077, I-65 Exit 299 — CAT Scale under Other Amenities, laundry room, dog wash, driver lounge; page header says Open 24 Hours; truck service 24h; (256) 287-1299; geo 34.05078, -86.87234. County `cullman` (Census).
+- Not listed: **Pilot #1481 Ozark** (3934 US-231) — page brands it "ONE9 Dealer #1481"; no 318 CAT offering in its LOB → excluded. **Love’s #206 Loxley** (I-10 Exit 44) — rechecked tonight, own page still shows "This location has limited services" → still held off the Mobile page. **City of Dothan Sanitary Landfill** — city’s own page says closed (no reopening date) → not listed; other area C&D / Coffee County landfills not checked for public weighing.
+
+Wiring: new `ozark_dothan_body()` + `write()` in `build.py`, NAV (`ozd`), footer list, "Alabama:" hub lines on home/404 and guides extended, Clanton page Related + gap text (US-231 south linked), Mobile page Related + gap text (Wiregrass linked; Loxley recheck note), Eutaw, Cullman, Hamilton and Moody pages Related, Cullman page body (order list, counts, lede, sources) for Petro, `tools/seo.py` PLACES (region "Alabama"), ADDING_A_PAGE county table.
+
+Alabama gaps / next: **Florida Panhandle I-10** — Pilot #374 Marianna (I-10/FL-71 Exit 142) and Pilot #1446 Ponce de Leon (I-10 Exit 96) showed CAT in Pilot’s nearby-store cards tonight (unverified on own pages) → candidate first Florida page, continuing east from Mobile / Dothan. Love’s #304 Steele (I-59 Exit 174) unchecked. Love’s #227 McCalla and #206 Loxley still held. **Georgia line** — Pilot #312 Tallapoosa GA (I-20 Exit 5, unchecked). Mississippi leftovers: Love’s #639 Lake, #677 West Point, #799 Walnut, #699 Magee. No chain truck stop in Enterprise, Eufaula, Troy, Abbeville or Andalusia.
+
+## Previous ship detail (3 Dec)
 
 **Mobile / Theodore / Robertsdale / Evergreen** (`/mobile-theodore-robertsdale/`, title "CAT & Truck Scales near Mobile, Theodore, Robertsdale & Evergreen, AL" — H1 "Public scales near Mobile, Theodore, Robertsdale and Evergreen, Alabama"): sixth Alabama page — the Gulf Coast on I-10 from the Mississippi line across Mobile Bay to Baldwin County, plus I-65 south from Evergreen into Mobile. All seven verified tonight (3 Dec) on operators’ own pages (Love’s: `CAT Scales` in the store amenity list, no "limited services" banner; Pilot Company: offering 318 "CAT Scale" in the primary Pilot Travel Center line of business, status Open; TA: `CAT Scale` under Other Amenities). Counties from the Census geocoder on operator coordinates (Conecuh, Mobile, Baldwin). Store lists: Love’s all-locations page (c1201/all.html — Evergreen, Prichard, Irvington, Loxley on this stretch), Pilot AL directory (c1201/pal.html — Satsuma, Theodore only on the Gulf), TA / Petro AL page (TA Mobile, TA Robertsdale). Pages cached in /workspace/wh-nightly/c1203.
 
